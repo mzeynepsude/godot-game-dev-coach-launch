@@ -1,0 +1,58 @@
+---
+name: godot-game-dev-coach-launch
+description: >-
+  Optional Launch & Marketing DLC (DRAFT) for Godot Game Dev Coach: game
+  product strategy, positioning, structured playtesting, and Godot Web / store
+  publishing checklists. Activates on "launch add-on", "game marketing",
+  "playtest plan", "web publish checklist", "oyun pazarlama", "yayın kontrol
+  listesi", "kullanıcı testi planı", "ürün özeti", "mağaza sayfası".
+license: MIT
+---
+
+# Godot Game Dev Coach — Launch & Marketing Add-on (DLC) *[DRAFT]*
+
+*Version 0.1.0 (Draft) · MIT License · Optional add-on for [godot-game-dev-coach](https://github.com/mzeynepsude/godot-game-dev-coach)*
+
+> **Status: `[DRAFT]`** — Early structure awaiting full content development and
+> real-project testing. Do not publish publicly until reviewed and tested.
+
+This add-on extends **Godot Game Dev Coach** once a game moves beyond an early
+prototype into **audience clarity, structured playtesting, marketing, and web /
+store publishing**. It does **not** duplicate the core coach's GDD, sprint, or
+coding rules — GDD and prototype building stay in `godot-game-dev-coach`, while
+this add-on owns product positioning (`urun-ozeti.md` / `product-brief.md`),
+deeper playtesting, and publishing readiness.
+
+## Read the right file first
+
+When a row applies, read that file **before** acting, and only that one:
+
+| When | Read |
+| :--- | :--- |
+| Positioning, player insight, value proposition, design-thinking discovery, pricing, or go-to-market planning | [product-strategy-draft.md](./references/product-strategy-draft.md) |
+| Planning structured playtests or synthesizing player feedback | [playtesting-guide.md](./references/playtesting-guide.md) |
+| Exporting and polishing a Godot Web (HTML5) build or store/itch.io page | [web-publish-checklist.md](./references/web-publish-checklist.md) |
+
+## Core principles of the Launch add-on
+
+- **Expand, do not repeat the core coach.** The core coach already includes a
+  minimal 4-step first release note (2–3 player check + basic itch.io page).
+  This add-on provides the deeper strategy, playtest structure, and web-export
+  polish checklist.
+- **Label synthetic tests honestly.** Any AI-simulated player, hook, or pricing
+  feedback must be clearly labeled as a **directional estimate ("yönsel tahmin")**
+  — never presented as real player research.
+- **Decisions stay with the developer.** Present positioning, pricing, and
+  launch choices as options with one clear recommendation and reason.
+- **Works in both Antigravity and Claude Code.** Pure Markdown coaching and
+  checklists — no tool-specific hooks or scripts required.
+
+## Credits & Inspiration
+
+- **Product Strategy & Game Marketing Concepts:** Inspired by **Halit Duran**
+  ([LinkedIn](https://www.linkedin.com/in/halit-duran-28310b47/)) and **GameUp
+  Türkiye**. All instructions here are written in our own words; never copy
+  third-party slide or skill text without explicit permission.
+- **Godot Web Publishing Checklist Inspiration:** Inspired by **Arif Kılıç**
+  ([ScratchBox](https://github.com/antrikotveguller/ScratchBox), MIT), adapted
+  for Godot 4 Web (HTML5) exports.

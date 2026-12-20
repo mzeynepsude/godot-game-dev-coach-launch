@@ -1,0 +1,17 @@
+{
+  "name": "godot-game-dev-coach-launch",
+  "displayName": "Godot Game Dev Coach — Launch & Marketing Add-on (Draft)",
+  "description": "Optional Launch & Marketing DLC for Godot Game Dev Coach: game positioning, structured playtesting, and Godot Web/store publishing checklists.",
+  "version": "0.1.0",
+  "author": {
+    "name": "mzeynepsude",
+    "url": "https://github.com/mzeynepsude"
+  },
+  "repository": "https://github.com/mzeynepsude/godot-game-dev-coach-launch",
+  "homepage": "https://github.com/mzeynepsude/godot-game-dev-coach-launch",
+  "suggestedPrompts": [
+    "Help me position my Godot game and draft a one-page product summary",
+    "Plan a structured playtest session and organize player feedback",
+    "Walk me through the Godot Web (HTML5) and itch.io publishing checklist"
+  ]
+}
