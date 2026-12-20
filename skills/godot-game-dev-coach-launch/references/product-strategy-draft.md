@@ -47,3 +47,13 @@ Keep it to one page:
 3. Platform & pricing posture
 4. Open assumptions to validate with real players
 5. Launch checklist status
+
+## Optional Ideation & Decision Helpers (On-Demand Only)
+
+Use only when the developer asks for fresh angles, wants to pressure-test a
+launch claim, or is torn on a big go-to-market tradeoff (pick one at a time,
+never force, and ask before installing any missing third-party skill):
+
+- **Fresh hooks, positioning angles, or store-page ideas** → `bmad-brainstorming` (`bmad-code-org/bmad-method@bmad-brainstorming`)
+- **Stress-testing `urun-ozeti.md`, value proposition, or launch scope** → `grill-me` (installed `/grill-me`)
+- **Major pricing, platform (itch.io vs. Steam vs. Web), or go-to-market tradeoffs** → `llm-council` (`aiwithremy/claude-skills-llm-council@llm-council`)
