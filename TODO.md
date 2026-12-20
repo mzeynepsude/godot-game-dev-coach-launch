@@ -11,6 +11,6 @@ Bu dosya geliştirme sürecindeki açık adımları tutar (yayına açmadan önc
 
 ## Deneme & Yayın (`v1.0.0`)
 - [ ] İlk yerel denemeyi kendi projemizde (ör. `FantastikMacera` veya mini örnek oyun) yap.
-- [ ] En az 2 davranış eval senaryosu (`evals/scenarios/`) ekle ve çalıştır.
+- [ ] En az 2 davranış eval senaryosu (`evals/scenarios/`) ekle ve çalıştır (biri normal kodlama sırasında DLC'nin sessiz kalmasını — uyku modu — doğrulamalı; diğeri 3 kapı anı + yayın kontrol listesini test etmeli).
 - [ ] Halit Duran'a yayın öncesi haber ver / kredi metnini teyit et.
 - [ ] Repo hazır olunca `private → public` yap, `v1.0.0` etiketle ve ana `godot-game-dev-coach` README'sindeki DLC linkini ekle.

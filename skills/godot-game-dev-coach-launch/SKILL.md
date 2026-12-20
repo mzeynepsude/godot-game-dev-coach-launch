@@ -33,6 +33,23 @@ When a row applies, read that file **before** acting, and only that one:
 | Planning structured playtests or synthesizing player feedback | [playtesting-guide.md](./references/playtesting-guide.md) |
 | Exporting and polishing a Godot Web (HTML5) build or store/itch.io page | [web-publish-checklist.md](./references/web-publish-checklist.md) |
 
+## When this add-on activates (Sleep mode + 3 gate moments)
+
+- **Default state: silent / asleep.** During normal development (GDD drafting,
+  sprints, GDScript, scenes, debugging, `F5` checks), stay completely out of
+  the way — zero marketing noise.
+- **Direct call (any time):** Activate immediately when the user explicitly
+  asks to market, position, playtest, or publish their game.
+- **3 optional gate moments (at most 1-sentence offer; drop it immediately on a no):**
+  1. **Gate 1 — Idea / GDD kickoff:** Only if the user already said they plan
+     to release the game — offer once to spend 10 minutes on target player &
+     value proposition (`urun-ozeti.md`) before coding.
+  2. **Gate 2 — First playable / demo ready:** Once a playable build exists,
+     offer once to plan a structured 5-player playtest.
+  3. **Gate 3 — Export / share moment:** When the user prepares a Web export or
+     itch.io / store page, bring in the Godot Web publishing checklist and
+     store-page review.
+
 ## Core principles of the Launch add-on
 
 - **Expand, do not repeat the core coach.** The core coach already includes a
