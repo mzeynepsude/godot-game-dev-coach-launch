@@ -32,6 +32,7 @@ All notable changes to this add-on are documented here. The format follows
   what is unknown, and check the project before agreeing.
 - Working rules adapted from the core coach: short replies, one question, and
   asking before anything public or costly.
+- Sites for checking Steam prices and estimated sales of similar games.
 - `evals/`: four behaviour scenarios with two sample projects.
 
 ### Fixed

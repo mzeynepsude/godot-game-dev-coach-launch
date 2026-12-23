@@ -42,6 +42,19 @@ already answers.
    complain about, its price, and where it is sold. Then write what they all
    share and the one thing yours does differently. Keep a link for every fact;
    an AI summary without a source is only a lead.
+
+   For Steam games, these independent sites help (checked 2026-12-23; none
+   belongs to Valve):
+
+   | Site | Use it for | Careful |
+   | :--- | :--- | :--- |
+   | [SteamDB](https://steamdb.info/) | Current price, price history, player counts | Does not show copies sold |
+   | [Gamalytic](https://gamalytic.com/) | Estimated sales and revenue | An estimate; its accuracy figures are its own. Some features may be paid |
+   | [Games Stats](https://games-stats.com/) | Estimated revenue, followers, reviews | An estimate |
+
+   Steam does not publish other developers' sales. Say "estimated", name the site
+   and the date, and compare two sites when the number matters. Never use another
+   game's estimate to promise what this game will earn.
 6. **First place the player sees the game.** Name one concrete place (a
    forum, a community server, a festival page, a store list). "Social media" is too
    broad to act on.
