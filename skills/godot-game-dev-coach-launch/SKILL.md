@@ -5,7 +5,8 @@ description: >-
   product strategy, positioning, structured playtesting, and Godot Web / store
   publishing checklists. Activates on "launch add-on", "game marketing",
   "playtest plan", "web publish checklist", "oyun pazarlama", "yayın kontrol
-  listesi", "kullanıcı testi planı", "ürün özeti", "mağaza sayfası".
+  listesi", "kullanıcı testi planı", "ürün özeti", "mağaza sayfası",
+  "launch plan", "release on Steam", "çıkış planı", "oyunu yayınlama".
 license: MIT
 ---
 
@@ -25,13 +26,16 @@ deeper playtesting, and publishing readiness.
 
 ## Read the right file first
 
-When a row applies, read that file **before** acting, and only that one:
+When a row applies, read that file **before** acting. Start with one file and
+open another only if that file sends you there or the topic changes:
 
 | When | Read |
 | :--- | :--- |
 | Positioning, player insight, value proposition, design-thinking discovery, pricing, or go-to-market planning | [product-strategy-draft.md](./references/product-strategy-draft.md) |
 | Planning structured playtests or synthesizing player feedback | [playtesting-guide.md](./references/playtesting-guide.md) |
+| Releasing on Steam, itch.io, or Google Play; choosing a date; launch day, first week, reviews, patches; tax or contract questions | [launch-map.md](./references/launch/launch-map.md), which leads to **one** branch file |
 | Exporting and polishing a Godot Web (HTML5) build or store/itch.io page | [web-publish-checklist.md](./references/web-publish-checklist.md) |
+| **Only when asked:** large playtests, A/B tests, analytics tools, pricing questions, translation, in-game purchases, early sales, investors, company setup, teamwork, or market figures | [optional-growth-guide.md](./references/optional-growth-guide.md) |
 
 ## When this add-on activates (Sleep mode + 3 gate moments)
 
@@ -48,7 +52,8 @@ When a row applies, read that file **before** acting, and only that one:
      offer once to plan a structured 5-player playtest.
   3. **Gate 3 — Export / share moment:** When the user prepares a Web export or
      itch.io / store page, bring in the Godot Web publishing checklist and
-     store-page review.
+     store-page review. For a full release, offer a launch plan from
+     `launch-map.md`.
 
 ## Core principles of the Launch add-on
 
@@ -59,6 +64,10 @@ When a row applies, read that file **before** acting, and only that one:
 - **Label synthetic tests honestly.** Any AI-simulated player, hook, or pricing
   feedback must be clearly labeled as a **directional estimate ("yönsel tahmin")**
   — never presented as real player research.
+- **End every round with a real player.** Close each strategy or playtest round
+  with one small real-player action the developer can do this week.
+- **Store rules change.** Separate official rules from developer experience, and
+  re-open the linked source before giving a date, fee, or legal point.
 - **Decisions stay with the developer.** Present positioning, pricing, and
   launch choices as options with one clear recommendation and reason.
 - **Works in both Antigravity and Claude Code.** Pure Markdown coaching and
@@ -70,6 +79,18 @@ When a row applies, read that file **before** acting, and only that one:
   ([LinkedIn](https://www.linkedin.com/in/halit-duran-28310b47/)) and **GameUp
   Türkiye**. All instructions here are written in our own words; never copy
   third-party slide or skill text without explicit permission.
+- **Audience Reach & Launch Ideas:** Inspired by **Kadir Can Kırkoyun**'s
+  GameUp Türkiye session.
+- **Promotion Readiness & Playtest Ideas:** Inspired by **Mustafa Yaya**'s
+  GameUp Türkiye session.
+- **Player Feeling & Test-to-Decision Ideas:** Inspired by **Levent Kopuz**'s
+  GameUp Türkiye session.
+- **Release Preparation & Idea-to-Company Roadmap:** Inspired by the GameUp
+  Türkiye session by **Cem Say** ([LinkedIn](https://www.linkedin.com/in/cemsay)).
+- **Launch Experience:** Lessons shared publicly by **Chris Zukowski** (How To
+  Market A Game), **BiteMe Games**, **Blargis** (Bloodthief), **Unreal
+  University**, **Vali**, **at0m**, **kağan**, and **Umut Irak**, retold in our
+  own words.
 - **Godot Web Publishing Checklist Inspiration:** Inspired by **Arif Kılıç**
   ([ScratchBox](https://github.com/antrikotveguller/ScratchBox), MIT), adapted
   for Godot 4 Web (HTML5) exports.

@@ -8,6 +8,17 @@ itch.io / a web page.
 > [ScratchBox](https://github.com/antrikotveguller/ScratchBox) (MIT), adapted
 > in our own words specifically for Godot 4 Web exports.
 
+## 0. Before You Export
+Checked 2026-12-23 in the [Godot web export guide](https://docs.godotengine.org/en/stable/tutorials/export/exporting_for_web.html):
+- [ ] **Renderer:** the web build uses Compatibility. Forward+ and Mobile do not
+  run there, so check how the game looks early.
+- [ ] **Language:** Godot 4 projects written in C# cannot be exported to the web.
+- [ ] **Threads off** unless you need them. This is the default and works better
+  with itch.io; threads need special server settings.
+- [ ] **Saves:** progress is kept in the browser and is lost in a private window
+  or when site data is cleared. Test it in a normal window and tell players.
+- [ ] **Upload limits:** see [launch/itch-io.md](./launch/itch-io.md).
+
 ## 1. Page Identity & Metadata
 - [ ] **Page title (`<title>`):** Game's real name, not "Godot" or a temp folder
   name (`Project Settings → Application → Config → Name` and Web export HTML

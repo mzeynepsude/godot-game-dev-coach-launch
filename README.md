@@ -8,39 +8,93 @@
 > İçerik geliştirilip gerçek bir oyun üzerinde denendikten sonra `v1.0.0` olarak
 > açılacaktır.
 
-## 🇹🇷 Türkçe: Nedir ve Kimin İçin?
+## 🇹🇷 Türkçe
 
-Bu paket, [**Godot Game Dev Coach**](https://github.com/mzeynepsude/godot-game-dev-coach)
-ana koçunun ikinci isteğe bağlı eklentisidir (**DLC 2: Pazarlama, Kullanıcı Testi ve Yayın**).
+[**Godot Game Dev Coach**](https://github.com/mzeynepsude/godot-game-dev-coach)
+için isteğe bağlı ikinci ek paket (**DLC 2: Pazarlama, Oyuncu Testi ve Yayın**).
 
-- **İlk prototipini yeni kuruyorsan buna ihtiyacın yok** — yalnızca ana koç yeterlidir.
-- **Oyununu oynanabilir hâle getirip dışarıya açma aşamasına geldiğinde** şu üç
-  konuda ana koçu genişletir:
-  1. **Ürün Stratejisi & Pazarlama:** Oyuncu içgörüsü, tasarım odaklı düşünme,
-     değer önerisi, konumlandırma (`urun-ozeti.md`), fiyatlama ve mağaza/itch.io
-     sayfası metni.
-  2. **Yapılandırılmış Kullanıcı Testleri (Playtesting):** Açıklama yapmadan
-     oyuncu gözlemleme, geri bildirimleri `P0 / P1 / P2 / Backlog` diye ayırma.
-  3. **Godot 4 Web (HTML5) Yayın Kontrol Listesi:** Sayfa başlığı, açıklama,
-     favicon, yükleme ekranı, çözünürlük/ölçekleme, mobil dokunmatik tuş kararı
-     ve gizli sekme son kontrolü.
+### Neden var?
 
-Hem **Google Antigravity** hem **Claude Code** ile çalışır.
+Oyunu yapmak işin bir yarısı. Diğer yarısında şu sorular çıkıyor: Bunu kim
+oynayacak? Oyuncular nerede takılıyor? Yayın sayfasında ne yazmalı? İlk
+oyuncuları nereden bulacağım?
+
+Ana koç oyunu tasarlamana ve yapmana yardım eder. Bu ek, oynanabilir bir sürümün
+olduktan sonra onu **gerçek oyunculara ulaştırmana** yardım eder. İlk
+prototipini yeni kuruyorsan bu eke henüz ihtiyacın yok.
+
+### İçinde neler var?
+
+| Bölüm | Sana ne kazandırır? |
+| :--- | :--- |
+| [Ürün stratejisi ve pazarlama](./skills/godot-game-dev-coach-launch/references/product-strategy-draft.md) | Hedef oyuncunu, oyunun hissini ve farkını netleştirir; ilk 10 oyuncu, mağaza sayfası, tanıtım videosu ve yayın sonrası adımlarını planlar |
+| [Oyuncu testi](./skills/godot-game-dev-coach-launch/references/playtesting-guide.md) | Kime, nasıl test ettireceğini, hangi soruları soracağını ve notları nasıl karara çevireceğini gösterir |
+| [Web yayını kontrol listesi](./skills/godot-game-dev-coach-launch/references/web-publish-checklist.md) | Godot 4 oyununu tarayıcıda yayınlamadan önce başlık, simge, yükleme, ekran boyutu ve kontrolleri gözden geçirir |
+| [Çıkış haritası](./skills/godot-game-dev-coach-launch/references/launch/launch-map.md) | Steam, itch.io veya Google Play seçimi, mağaza kuralları, son kontroller, yayın günü, ilk hafta, yorumlar, gelir ve sözleşme soruları. Yalnızca ihtiyacın olan dalı açar |
+| [Opsiyonel büyüme rehberi](./skills/godot-game-dev-coach-launch/references/optional-growth-guide.md) | Fiyat, çeviri, ölçüm araçları, büyük testler, yatırım, şirketleşme ve ekip konuları |
+
+### Nasıl çalışır?
+
+1. **Sessizce bekler.** Sen kod yazarken pazarlama konusu açmaz.
+2. **Üç anda kısaca sorar:** yayınlamayı düşündüğün bir oyuna başlarken, ilk
+   oynanabilir sürüm hazır olunca ve oyunu paylaşırken. "Hayır" dersen konuyu
+   kapatır.
+3. **İstediğinde hemen başlar.** Örneğin: *"Oyunum için kullanıcı testi planı
+   yapalım"* veya *"Mağaza sayfamı hazırlayalım"*.
+4. **Adım adım ilerler.** Kararlarını tek sayfalık `docs/urun-ozeti.md` dosyasında
+   toplar ve her turu gerçek bir oyuncuyla yapılacak küçük bir adımla bitirir.
+
+Opsiyonel rehber yalnızca sen sorarsan açılır. Yapay zekânın oyuncu tahminleri
+her zaman "yönsel tahmin" diye işaretlenir, gerçek oyuncu görüşü yerine geçmez.
+Son kararı sen verirsin.
+
+**Google Antigravity** ve **Claude Code** için hazırlandı; ana koçla birlikte
+kullanılır.
 
 ---
 
-## 🇬🇧 English: What It Is & Who It's For
+## 🇬🇧 English
 
-The second optional add-on (**DLC 2**) for
-[**Godot Game Dev Coach**](https://github.com/mzeynepsude/godot-game-dev-coach),
-covering product positioning, structured playtesting, and Godot 4 Web / store
-publishing.
+The second optional add-on (**DLC 2: Marketing, Playtesting & Publishing**) for
+[**Godot Game Dev Coach**](https://github.com/mzeynepsude/godot-game-dev-coach).
 
-- **Works in both Google Antigravity and Claude Code** (pure Markdown coaching
-  and checklists — no tool-specific hooks or binaries).
-- **Expands, never duplicates the core coach:** GDD, sprint planning, and
-  GDScript stay in `godot-game-dev-coach`; this add-on owns `product-brief.md`
-  (`urun-ozeti.md`), deeper playtesting, and publishing checklists.
+### Why does it exist?
+
+Building the game is half the work. Then come other questions: Who will play it?
+Where do players get stuck? What should the release page say? Where will the
+first players come from?
+
+The core coach helps you design and build. Once you have a playable version, this
+add-on helps you **bring it to real players**. If you are still building your
+first prototype, you do not need it yet.
+
+### What is inside?
+
+| Part | What it helps you do |
+| :--- | :--- |
+| [Product strategy & marketing](./skills/godot-game-dev-coach-launch/references/product-strategy-draft.md) | Define your player, the feeling, and what makes the game different; plan the first 10 players, store page, trailer, and steps after launch |
+| [Playtesting guide](./skills/godot-game-dev-coach-launch/references/playtesting-guide.md) | Choose testers, ask useful questions, and turn notes into decisions |
+| [Web publishing checklist](./skills/godot-game-dev-coach-launch/references/web-publish-checklist.md) | Check title, icon, loading, screen size, and controls before a Godot 4 browser release |
+| [Launch map](./skills/godot-game-dev-coach-launch/references/launch/launch-map.md) | Choose Steam, itch.io, or Google Play; check store rules and readiness; plan launch day, the first week, reviews, income, and contract questions. Opens only the branch you need |
+| [Optional growth guide](./skills/godot-game-dev-coach-launch/references/optional-growth-guide.md) | Pricing, translation, analytics tools, larger tests, funding, company setup, and teamwork |
+
+### How does it work?
+
+1. **It stays quiet** while you are coding.
+2. **It offers help at three moments:** when you start a game you plan to
+   release, when the first playable version is ready, and when you share it. Say
+   no and it drops the subject.
+3. **It starts whenever you ask.** For example: *"Plan a playtest for my game"* or
+   *"Help me prepare my store page"*.
+4. **It goes step by step.** Decisions are kept in a one-page
+   `docs/product-brief.md`, and each round ends with one small action involving a
+   real player.
+
+The optional guide opens only when you ask. AI guesses about players are always
+labeled as estimates and never replace real players. You make the final call.
+
+Made for **Google Antigravity** and **Claude Code**, alongside the core coach,
+which still owns the GDD, sprint planning, and GDScript.
 
 ## Security & Trust
 
@@ -54,10 +108,21 @@ instructions and `plugin.json` metadata.
   ([LinkedIn](https://www.linkedin.com/in/halit-duran-28310b47/)) and **GameUp
   Türkiye**. All instructions are written in our own words; third-party slides
   or skill text are never copied without permission.
+- **Further ideas from GameUp Türkiye sessions by:** **Kadir Can Kırkoyun**
+  (audience reach), **Mustafa Yaya** (promotion readiness), **Levent Kopuz**
+  (test-to-decision steps), and **Cem Say**
+  ([LinkedIn](https://www.linkedin.com/in/cemsay), release preparation).
+- **Launch experience shared publicly by:** **Chris Zukowski** (How To Market A
+  Game), **BiteMe Games**, **Blargis** (Bloodthief), **Unreal University**,
+  **Vali**, **at0m**, **kağan**, and **Umut Irak**.
 - **Godot Web Publishing Checklist Inspiration:** Inspired by **Arif Kılıç**
   ([ScratchBox](https://github.com/antrikotveguller/ScratchBox) ·
   [Live Site](https://antrikotveguller.github.io/ScratchBox/), MIT license),
   adapted specifically for Godot 4 Web (HTML5) exports.
+
+The people and organizations named here have not reviewed or endorsed this
+project. / Burada adı geçen kişi ve kurumlar bu projeyi incelemiş veya onaylamış
+sayılmaz.
 
 ## License
 
