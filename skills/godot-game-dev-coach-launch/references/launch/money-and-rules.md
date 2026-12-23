@@ -31,7 +31,7 @@ amount before their own taxes [Experience]. Plan with the last line, not the
 first.
 
 ## Before opening a company
-- One first-time developer in Türkiye opened a company months before release,
+- One first-time developer opened a company months before release,
   relying on a support rule that then changed, and paid more in costs than the
   game earned [Experience].
 - Ask an accountant **before** opening one: When is it needed? What does it cost
@@ -50,11 +50,19 @@ first.
 
 A lawyer reads the contract before anyone signs.
 
-## Türkiye: digital games law
+## Local game laws
+Countries can have their own rules on age ratings, privacy, and consumer rights.
+Check the official sources for where the developer lives and where the game is
+sold. Read the section below only if Türkiye is one of them.
+
+### Türkiye: digital games law
 - [Rule] Law 7578 (Official Gazette, 1 May 2026) added game rules to Law 5651.
   The duties for **game platforms** took effect six months later. A platform may
   offer an unrated game only under the highest age category [1].
-- The duties read were written for platforms, not directly for developers.
+- [Rule] The law defines "game developer" and "game platform" separately and puts
+  these duties on platforms. A platform can also be an individual person who
+  provides the technical means to show, sell, distribute, or play games online,
+  and provides or manages players' access to them [1].
 - [Check] Whether a developer who offers a game on their **own website** counts
   as a platform, how rating will work in practice, and which authority is
   responsible. Look for the current regulation or ask a lawyer.

@@ -34,10 +34,11 @@ strong adult themes in the page settings.
 - [Rule] Browser games can only take donations. To charge, offer the game as a
   download [4].
 - [Rule] Any price you set is a minimum; players may pay more [5].
-- [Rule] You choose itch.io's share, from 0 to 100%. Payment companies take their
-  own fee, about $0.30 + 2.9% per payment [4].
+- [Rule] You choose itch.io's share, from 0 to 100%; the default is 10%. Payment companies take their
+  own fee, about $0.30 + 2.9% for most payments [4].
 - [Rule] If itch.io collects the money for you, payouts need a tax form, at
-  least $5, and PayPal or Payoneer. Reviews can take a week or two [4].
+  least $5, and PayPal or Payoneer. Payout reviews take at
+  least 7 days and usually 10-14 [4].
 - [Check] Whether the chosen payment company works in the developer's country.
 
 ## Sources

@@ -6,15 +6,15 @@ Checked 2026-12-23. Open the source again before acting on a date or a fee.
 | When | Do | Label |
 | :--- | :--- | :--- |
 | As early as possible | Register, then complete identity, bank, and tax details. Tax checks may take up to 30 days | [Rule] [1] |
-| At least 21 days before release | Pay the $100 app fee. The wait applies to your first few games | [Rule] [1][2] |
+| At least 21 days before release | Pay the $100 app fee. The wait applies to your first few games | [Rule] [1] |
 | Months before | Open the "Coming Soon" page. The minimum is 2 weeks; one Steam marketing specialist advises at least 6 months | [Rule] [3] / [Experience] |
-| At least 7 business days before the page goes live | Submit the store page for review | [Rule] [3] |
+| At least 7 business days before the page goes live | Submit the store page for review. It must be submitted before the build | [Rule] [3][4] |
 | Several weeks before release | Submit the final build | [Experience] |
 | Up to 2 weeks before release | Last chance to change the date yourself | [Rule] [5] |
 | Release day | Press the release button. Approved games do not release themselves | [Rule] [4] |
 
-**[Check] Review times.** Steam's documentation says 3-5 business days [4], or
-1-5 days on another page [1]. In late 2026 developers reported much longer
+**[Check] Review times.** Steam's documentation says the store page usually
+takes 3-5 business days [4]; another page gives 1-5 days for reviews [1]. In late 2026 developers reported much longer
 waits. Do not announce a date until the page **and** the build are approved.
 
 The fee is not refunded, but is paid back after the game reaches $1,000 in
@@ -60,6 +60,8 @@ Required before review: general content, mature content, and generative AI [7].
 - Launch discount: 7-14 days, 40% at most; Steam suggests 10-15%. Set it up
   **before** release [13].
 - Wishlist emails for later discounts start at 20% [13].
+- After release, or after raising the price, a game cannot be discounted for 30
+  days; only a launch discount set up beforehand is exempt [13].
 - Discounts normally need 30 days between them; seasonal sales have exceptions
   [13]. Go down slowly instead of cutting deeply after a weak launch
   [Experience].

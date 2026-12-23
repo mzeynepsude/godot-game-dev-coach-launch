@@ -13,6 +13,9 @@
 [**Godot Game Dev Coach**](https://github.com/mzeynepsude/godot-game-dev-coach)
 için isteğe bağlı ikinci ek paket (**DLC 2: Pazarlama, Oyuncu Testi ve Yayın**).
 
+> **Amacı:** Godot ile yaptığın oyunu yayınlamana ve pazarlamana yardım etmek.
+> Oyunu tasarlamak ve kodlamak ana koçun işidir.
+
 ### Neden var?
 
 Oyunu yapmak işin bir yarısı. Diğer yarısında şu sorular çıkıyor: Bunu kim
@@ -31,7 +34,7 @@ prototipini yeni kuruyorsan bu eke henüz ihtiyacın yok.
 | [Oyuncu testi](./skills/godot-game-dev-coach-launch/references/playtesting-guide.md) | Kime, nasıl test ettireceğini, hangi soruları soracağını ve notları nasıl karara çevireceğini gösterir |
 | [Web yayını kontrol listesi](./skills/godot-game-dev-coach-launch/references/web-publish-checklist.md) | Godot 4 oyununu tarayıcıda yayınlamadan önce başlık, simge, yükleme, ekran boyutu ve kontrolleri gözden geçirir |
 | [Çıkış haritası](./skills/godot-game-dev-coach-launch/references/launch/launch-map.md) | Steam, itch.io veya Google Play seçimi, mağaza kuralları, son kontroller, yayın günü, ilk hafta, yorumlar, gelir ve sözleşme soruları. Yalnızca ihtiyacın olan dalı açar |
-| [Opsiyonel büyüme rehberi](./skills/godot-game-dev-coach-launch/references/optional-growth-guide.md) | Fiyat, çeviri, ölçüm araçları, büyük testler, yatırım, şirketleşme ve ekip konuları |
+| [Opsiyonel büyüme rehberi](./skills/godot-game-dev-coach-launch/references/optional-growth-guide.md) | Fiyat, çeviri, "yakında" sayfası, erken satış, ölçüm araçları ve büyük testler |
 
 ### Nasıl çalışır?
 
@@ -39,7 +42,8 @@ prototipini yeni kuruyorsan bu eke henüz ihtiyacın yok.
 2. **Üç anda kısaca sorar:** yayınlamayı düşündüğün bir oyuna başlarken, ilk
    oynanabilir sürüm hazır olunca ve oyunu paylaşırken. "Hayır" dersen konuyu
    kapatır.
-3. **İstediğinde hemen başlar.** Örneğin: *"Oyunum için kullanıcı testi planı
+3. **İstediğinde hemen başlar.** Çok sayıda becerin kuruluysa cümleye "Koç,"
+   diye başla; yoksa eklenti açılmayabilir. Örneğin: *"Oyunum için kullanıcı testi planı
    yapalım"* veya *"Mağaza sayfamı hazırlayalım"*.
 4. **Adım adım ilerler.** Kararlarını tek sayfalık `docs/urun-ozeti.md` dosyasında
    toplar ve her turu gerçek bir oyuncuyla yapılacak küçük bir adımla bitirir.
@@ -57,6 +61,9 @@ kullanılır.
 
 The second optional add-on (**DLC 2: Marketing, Playtesting & Publishing**) for
 [**Godot Game Dev Coach**](https://github.com/mzeynepsude/godot-game-dev-coach).
+
+> **Purpose:** to help you publish and market the game you made with Godot.
+> Designing and coding the game stay with the core coach.
 
 ### Why does it exist?
 
@@ -76,7 +83,7 @@ first prototype, you do not need it yet.
 | [Playtesting guide](./skills/godot-game-dev-coach-launch/references/playtesting-guide.md) | Choose testers, ask useful questions, and turn notes into decisions |
 | [Web publishing checklist](./skills/godot-game-dev-coach-launch/references/web-publish-checklist.md) | Check title, icon, loading, screen size, and controls before a Godot 4 browser release |
 | [Launch map](./skills/godot-game-dev-coach-launch/references/launch/launch-map.md) | Choose Steam, itch.io, or Google Play; check store rules and readiness; plan launch day, the first week, reviews, income, and contract questions. Opens only the branch you need |
-| [Optional growth guide](./skills/godot-game-dev-coach-launch/references/optional-growth-guide.md) | Pricing, translation, analytics tools, larger tests, funding, company setup, and teamwork |
+| [Optional growth guide](./skills/godot-game-dev-coach-launch/references/optional-growth-guide.md) | Pricing, translation, "coming soon" page, early sales, analytics tools, and larger tests |
 
 ### How does it work?
 
@@ -84,7 +91,8 @@ first prototype, you do not need it yet.
 2. **It offers help at three moments:** when you start a game you plan to
    release, when the first playable version is ready, and when you share it. Say
    no and it drops the subject.
-3. **It starts whenever you ask.** For example: *"Plan a playtest for my game"* or
+3. **It starts whenever you ask.** If you have many skills installed, start with
+   "Coach," or the add-on may not open. For example: *"Plan a playtest for my game"* or
    *"Help me prepare my store page"*.
 4. **It goes step by step.** Decisions are kept in a one-page
    `docs/product-brief.md`, and each round ends with one small action involving a

@@ -22,17 +22,14 @@ already answers.
 
 1. **Describe the player by situation, not by age group.** When and where do
    they play, on which device, for how many minutes, and what interrupts them?
-   - Weak: *"Students aged 18–24."*
-   - Better: *"A parent on the sofa after the kids are asleep, on a laptop with a
-     trackpad, about twenty minutes, may have to stop at any moment."*
+   - Weak: only an age range.
+   - Better: place, device, session length, and likely interruptions.
 2. **Write the problem without the solution.** Use one sentence: **who** +
    **what they need** + **why**. If the sentence names your game or a feature,
    rewrite it.
-   - Weak: *"Players need a cozy farming game with autosave."*
-   - Better: *"Tired parents want to feel they finished something in one short
-     evening session, because long quests leave them stuck in the middle."*
-   - Not every game solves a practical problem. A feeling counts too (*"wants a
-     calm ten minutes before sleep"*).
+   - Weak: names a genre or a feature as the need.
+   - Better: *"[Player] wants [need or feeling] because [reason]."*
+   - Not every game solves a practical problem. Wanting a feeling counts too.
 3. **Name the target feeling.** Ask what the player should feel while playing
    (calm, tension, pride). Use it to accept or reject features: a countdown
    timer works against a calm game, however well it is made.
@@ -45,13 +42,11 @@ already answers.
    complain about, its price, and where it is sold. Then write what they all
    share and the one thing yours does differently. Keep a link for every fact;
    an AI summary without a source is only a lead.
-6. **First place the player sees the game.** Name one concrete place (a class
-   group, a forum, a festival page, a friend's phone). "Social media" is too
+6. **First place the player sees the game.** Name one concrete place (a
+   forum, a community server, a festival page, a store list). "Social media" is too
    broad to act on.
 7. **Choose the platform from that answer.** Go where this player already plays,
    then check that the team can build and test for it.
-   Example: a tired parent on a laptop suggests a browser build before a phone
-   app.
 
 Mark every answer as **known** (seen or heard from real players) or **assumed**.
 Assumptions go into section 4 of the brief.
@@ -65,8 +60,8 @@ Assumptions go into section 4 of the brief.
   1. **Need:** Has anyone outside the team shown they want this?
   2. **Feasibility:** Can we finish and support it with our time, skills, and
      the store's rules?
-  3. **Sustainability:** Is the likely audience and income (or, for a free or
-     student game, the learning and portfolio value) worth the cost?
+  3. **Sustainability:** Is the likely audience and income (or, for a free
+     game, the learning and portfolio value) worth the cost?
 
   A "no" or "don't know" is not a stop sign: turn it into the next small test.
 - **Compare two hooks:** Write two store lines that promise *different* things,
@@ -90,7 +85,7 @@ Assumptions go into section 4 of the brief.
   a question cannot be answered without it. Scope itself stays with the core
   coach's roadmap.
 - **Pricing & packaging:** Free web demo vs. paid build, itch.io pay-what-you-want
-  vs. fixed price (adapted to indie/student scope). For a paid game, see the
+  vs. fixed price (adapted to a small team's scope). For a paid game, see the
   price questions in [optional-growth-guide.md](./optional-growth-guide.md).
 
 ### 3. Go-to-Market & Store Presence
@@ -107,13 +102,13 @@ developer is now, and suggest **one or two** next steps from it.
   that before polishing the store page.
 - **Ask for help with one clear question.** *"Does this page tell you what the
   player does?"* gets better answers than *"Any advice on marketing?"*
-- **Bring one question and one result to a mentor.** *"Three of five players quit
-  at the bridge; would you change the level or the hint?"* saves everyone time.
+- **Bring one question and one result to a mentor.** State what you
+  observed and the choice you are unsure about; it saves everyone time.
 - **Prepare for events.** Before a fair or meetup, choose who to talk to and ask
   for a time in advance. Carry a gameplay video of about 60 seconds that works
   without sound. Use the event to watch strangers play.
 - **One small partnership:** Look for someone who already has the right
-  audience: a school club, a small streamer, an event. Ask for one specific
+  audience: a community, a small streamer, an event. Ask for one specific
   thing and say what they get in return.
 
 #### Store page and final checks
@@ -129,7 +124,8 @@ developer is now, and suggest **one or two** next steps from it.
 - **Rights check before release:** For all code, art, music, sound, fonts, and
   add-ons, record who made it, which license applies, and whether credit is
   required. Get written permission from teammates and freelancers. Replace
-  anything with an unclear source.
+  anything with an unclear source. Official mascots, event names, and logos need
+  their owner's permission too; naming the source is not permission.
 - **Prepare for copies.** Keep dated proof of your work (Git history, source
   files, early videos) and know where the store accepts infringement reports.
   Copying cannot be fully prevented, so do not promise that it can.
@@ -186,7 +182,7 @@ For launch day, urgent fixes, and reviews, open
   Pick one that answers the current question; do not chase all four.
 - **Before collecting any data, answer three questions:** Do we really need it?
   How will players be told and asked? What do the current privacy law and store
-  rules require (KVKK in Türkiye)? Look the rules up in official sources. Do not
+  rules require where your players live? Look the rules up in official sources. Do not
   assume that installing a game counts as consent, and be extra careful when
   players may be children.
 
@@ -205,8 +201,7 @@ For launch day, urgent fixes, and reviews, open
 ## Close Every Round With a Real Player
 
 End each strategy round with **one action involving a real player, doable this
-week**: who, what to show or ask, and by when. Example: *"Show both hook lines
-to three classmates by Friday."* Record the result in the brief before starting
+week**: who, what to show or ask, and by when. Record the result in the brief before starting
 another round.
 
 ## Planned Output File (`docs/urun-ozeti.md` / `docs/product-brief.md`)

@@ -4,11 +4,15 @@ Use before submitting a build. Fix blockers first; the rest is a choice.
 
 ## Blockers
 - [ ] The **exported** build runs on a computer that never had Godot installed.
+      For a browser game, open the public link on a second computer.
 - [ ] A new player can start, finish, and restart without help.
-- [ ] Saving, quitting, and loading works.
+- [ ] Saving, quitting, and loading works. "Continue" opens the **newest** save
+      and brings back quest progress, not only position and health.
 - [ ] A save from the previous version still opens. Put a version number in the
       save file so later updates can convert it.
 - [ ] No crash in the longest or busiest level.
+- [ ] Every public link (store, personal site, README) opens the same version.
+      Redirect old copies instead of deleting them, so shared links still work.
 - [ ] Every asset has a clear license (see the rights check in
       [../product-strategy-draft.md](../product-strategy-draft.md)).
 

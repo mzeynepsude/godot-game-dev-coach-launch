@@ -3,10 +3,11 @@
 Bu dosya geliştirme sürecindeki açık adımları tutar (yayına açmadan önce temizlenecek veya güncellenecek).
 
 ## İçerik geliştirme
-**Eğitim videoları** (notlar ve video listesi yalnızca yerelde: `Benn/Notlar/Launch-DLC/`)
+**Eğitim videoları** (notlar repoda tutulmaz)
 
 > **Kural:** Her videoda transkriptin yanında **slaytlara da bakılacak**, ayrıntılı not çıkarılacak. Yakalanamayan slayt olursa nota yazılacak.
-> **Bilgi atma:** Ana akışa uymayan fikirler elenmez, `references/optional-growth-guide.md` dosyasına opsiyonel olarak yazılır.
+> **Bilgi atma:** Yayın ve pazarlamayla ilgili ama ana akışa uymayan fikirler `references/optional-growth-guide.md` dosyasına yazılır. Konu dışı olanlar repoya girmez, yerel notlarda saklanır.
+> **Genel kalsın:** Ek herkes içindir. Kişisel proje adı, kişiye özel örnek ve uydurma örnek yazılmaz; gerekirse genel anlatım veya doldurulacak kalıp kullanılır.
 > **Gizlilik:** Video linkleri ve ID'leri bu repoya, README'ye veya SKILL.md'ye **kesinlikle eklenmeyecek**.
 
 - [x] 1. Halit Duran: üç oturum okundu, önemli slaytlara bakıldı; 7 fikir + slaytlardan 4 madde taslağa işlendi
@@ -16,18 +17,19 @@ Bu dosya geliştirme sürecindeki açık adımları tutar (yayına açmadan önc
 - [x] Mustafa Yaya notundaki 8 "Al" fikri taslağa işlendi
 - [x] 4. Levent Kopuz: transkript ve 34 sayfalık sunumun tamamı incelendi
 - [x] Levent Kopuz notundaki 9 "Al" fikri taslağa işlendi
-- [x] Opsiyonel konular ayrı dosyaya yazıldı: `references/optional-growth-guide.md` (büyük test, A/B, ölçüm araçları, yatırımcı, ekip, pazar rakamları)
-- [ ] `optional-growth-guide.md` içindeki pazar rakamlarını asıl raporlardan doğrula
+- [x] Opsiyonel konular ayrı dosyaya yazıldı: `references/optional-growth-guide.md` (büyük test, A/B, ölçüm araçları, fiyat, çeviri, erken satış)
+- [x] Konu dışı bölümler (yatırım, şirket, ekip, pazar rakamları) ekten çıkarıldı
 - [x] 5. Cem Say: transkript ve slaytlar incelendi; opsiyonel konular ek dosyaya yazıldı
 - [x] Cem Say notundaki 8 "Al" fikri taslağa işlendi
 - [x] 6. Yatırım sunumu (Berat Şeyma Çelik): transkript ve slaytlar incelendi; 13 sayfalık şablonun 12 sayfası görüldü
 - [x] Yatırım sunumu eğitimi ekin dışında bırakıldı (sprinte özeldi; kullanıcı kararı). Notlar yerelde duruyor
 - [x] Halit Duran'ın gelmeyen kitindeki 8 işlevin karşılığı kontrol edildi; eksik kalan fikir karşılaştırması kendi cümlelerimizle yazıldı, tasarım ve prototip ana koçta
 - [x] Yerel taslak gözden geçirildi, CHANGELOG yazıldı
-- [x] Yayın araştırmasının ilk turu yapıldı (Steam, itch.io, Google Play, Türkiye düzenlemesi). Not: `Benn/Notlar/Launch-DLC/07-Yayin-arastirmasi.md`
-- [x] Yerli ve yabancı geliştirici videoları incelendi. Not: `Benn/Notlar/Launch-DLC/08-Gelistirici-deneyimleri.md`
+- [x] Yayın araştırmasının ilk turu yapıldı (Steam, itch.io, Google Play, Türkiye düzenlemesi).
+- [x] Yerli ve yabancı geliştirici videoları incelendi.
 - [x] Araştırma `references/launch/` altında ağaç yapısına çevrildi; SKILL.md, README ve CHANGELOG bağlandı
-- [ ] `references/launch/` rehberini gerçek bir oyunun çıkış planında dene
+- [x] `references/launch/` rehberi gerçek bir oyunun çıkış planında denendi (itch.io dalı); çıkan 8 eksik eklendi.
+- [ ] Çıkış günü ve ilk hafta rehberini gerçek bir yayında dene
 - [ ] Yayından önce mağaza kurallarını kaynaklarından yeniden kontrol et (son kontrol: 2026-12-23)
 - [ ] Steam inceleme süresini netleştir (belge 3-5 iş günü diyor, geliştiriciler daha uzun bildiriyor)
 - [x] Değişiklikler commit edildi ve gönderildi (2026-12-23, kullanıcı isteğiyle)
@@ -38,9 +40,11 @@ Bu dosya geliştirme sürecindeki açık adımları tutar (yayına açmadan önc
 - [ ] `references/playtesting-guide.md` rehberini gerçek 5 kişilik kullanıcı testinde dene.
 
 ## Deneme & Yayın (`v1.0.0`)
-- [ ] İlk yerel denemeyi kendi projemizde (ör. `FantastikMacera` veya mini örnek oyun) yap.
-- [ ] En az 2 davranış eval senaryosu (`evals/scenarios/`) ekle ve çalıştır (biri normal kodlama sırasında DLC'nin sessiz kalmasını — uyku modu — doğrulamalı; diğeri 3 kapı anı + yayın kontrol listesini test etmeli).
-- [ ] Fikri kullanılan her eğitmenin LinkedIn linkini ekle (linkleri kullanıcı verecek; tahmini link yazma). Liste: `Benn/Notlar/Launch-DLC/KREDILER.md`
+- [x] İlk yerel deneme gerçek bir Godot oyununun çıkış planında yapıldı.
+- [x] 4 eval senaryosu yazıldı ve çalıştırıldı (`evals/results/2026-12-23-v0.1.0.md`)
+- [ ] 3 kapı anı için senaryo ekle; 01 ve 04'ü yayından önce üçer kez çalıştır
+- [ ] Çok beceri kurulu bilgisayarda eklentinin "Koç" demeden de açılmasını sağla (ana koça yönlendirme satırı eklemek bir seçenek)
+- [ ] Fikri kullanılan her eğitmenin LinkedIn linkini ekle (linkleri kullanıcı verecek; tahmini link yazma).
 - [ ] Kredi verilen herkese yayın öncesi haber ver, adının ve linkinin yazılmasına onay al.
 - [x] README'ye "Bu kişiler projeyi onaylamış sayılmaz" notu eklendi
 - [ ] Yayından önce slayt veya skill metni kopyalanmadığını son kez kontrol et.

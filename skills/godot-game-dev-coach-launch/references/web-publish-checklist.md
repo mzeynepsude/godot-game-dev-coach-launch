@@ -17,6 +17,7 @@ Checked 2026-12-23 in the [Godot web export guide](https://docs.godotengine.org/
   with itch.io; threads need special server settings.
 - [ ] **Saves:** progress is kept in the browser and is lost in a private window
   or when site data is cleared. Test it in a normal window and tell players.
+- [ ] **Release export:** upload a release build, not a debug build.
 - [ ] **Upload limits:** see [launch/itch-io.md](./launch/itch-io.md).
 
 ## 1. Page Identity & Metadata
@@ -55,6 +56,9 @@ Checked 2026-12-23 in the [Godot web export guide](https://docs.godotengine.org/
     (D-Pad / action buttons) and portrait/landscape scaling.
   - If **desktop only:** say so plainly at the top of the itch.io page and do
     not enable broken mobile flags.
+- [ ] **Browser shortcuts:** the browser may act on some keys first. `F5` reloads
+  the page, `Ctrl+W` closes the tab, and `Esc` leaves fullscreen. Use other keys
+  in the web build, and keep the page's key list the same as the game's.
 - [ ] **Controls visible in-game:** Players can see the keys on the start screen
   or pause menu without scrolling back to the store description.
 

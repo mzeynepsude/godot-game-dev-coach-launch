@@ -3,7 +3,8 @@
 Start here for anything about releasing a game. Answer the questions, open
 **one** branch, and come back only when the next step needs another one.
 
-> **Draft status:** Researched on 2026-12-23; not yet tried on a real release.
+> **Draft status:** Researched on 2026-12-23. The itch.io path was tried while
+> planning one release; Steam, Google Play, and launch week are still untried.
 
 ## How to read the labels
 - **[Rule]** comes from the store's or government's own page. Follow it, but
@@ -11,10 +12,15 @@ Start here for anything about releasing a game. Answer the questions, open
 - **[Experience]** is what individual developers reported. Useful, not proof.
 - **[Check]** is unclear or sources disagree. Say so; never state it as fact.
 
+**Before giving a date, fee, limit, or legal point:** open the numbered source
+in the branch file. If it cannot be opened, give the "checked" date from the
+file and say it was not checked again today. If the source and this guide
+disagree, trust the source and tell the developer.
+
 ## Pick a branch
 
 ```text
-Is there a playable build that strangers have tried?
+Have strangers tried a recent playable build?
 ├─ No  → stop here: ../playtesting-guide.md
 └─ Yes → Has the developer chosen a store?
    ├─ No  → "Choose a store" below
@@ -28,10 +34,17 @@ Is there a playable build that strangers have tried?
       └─ Browser export settings .................. ../web-publish-checklist.md
 ```
 
+**Tested an old build only?** If the controls, tutorial, or main loop changed
+since, test again before calling it a release.
+
+**Already public as a test build?** That is not a launch yet. Keep the page,
+say "playtest" in the title, and use this plan for the step from test to
+release.
+
 ## Choose a store
 | Situation | Suggest | Why |
 | :--- | :--- | :--- |
-| First game, class project, or short prototype | itch.io, browser build | No fee, nothing to install, quick feedback |
+| First game, jam game, or short prototype | itch.io, browser build | No fee, nothing to install, quick feedback |
 | Finished PC game that strangers already enjoy | Steam | Largest reach, but costs money and needs months of preparation |
 | Game designed for phones | Google Play | Needs a tester group before release |
 
@@ -62,3 +75,7 @@ a time.
 Work backwards from the target date: store waiting times first, then the final
 build, then the page, then the announcement. If the dates do not fit, move the
 release instead of cutting the tests.
+
+If the date cannot move (a jam, competition, or event), make the game smaller
+instead: one finished level is better than three unfinished ones. Check that
+every plan document names the same scope.

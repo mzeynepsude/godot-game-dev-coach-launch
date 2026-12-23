@@ -14,8 +14,8 @@ All notable changes to this add-on are documented here. The format follows
 - Web checklist: Godot 4 export limits (Compatibility renderer, threads, C#) and
   browser save checks.
 - `references/optional-growth-guide.md`: opened only on request; large tests, A/B
-  tests, analytics tools, pricing, translation, funding, company setup, teamwork,
-  and market figures (not yet verified against the original reports).
+  tests, analytics tools, pricing, translation, a "coming soon" page, early
+  sales, and in-game purchases.
 - Product strategy: situation-based player description, target feeling, hook
   comparison, similar-game check, first 10 players, paid-promotion gate, trailer
   rule, rights check, data and privacy questions, and an honest selling line.
@@ -24,7 +24,28 @@ All notable changes to this add-on are documented here. The format follows
 - Credits for Kadir Can Kırkoyun, Mustafa Yaya, Levent Kopuz, and Cem Say, plus
   a non-endorsement note.
 
+- Launch checks from a first trial: old test builds, fixed deadlines, matching
+  public links, save progress, browser shortcuts, permission for official names
+  and mascots, and testers under 18.
+
+- Accuracy rules in SKILL.md: open the source first, say how sure you are, admit
+  what is unknown, and check the project before agreeing.
+- Working rules adapted from the core coach: short replies, one question, and
+  asking before anything public or costly.
+- `evals/`: four behaviour scenarios with two sample projects.
+
+### Fixed
+- Store facts compared with the official pages again on 2026-12-23: the source of
+  Steam's 21-day wait, review order, the 30-day discount wait, Google Play review
+  and Families wording, and itch.io's default share and payout time.
+
+### Removed
+- Funding, company setup, teamwork, and market figures, which are outside the
+  purpose of publishing and marketing a game.
+
 ### Changed
+- README and SKILL.md now state the purpose and scope first.
+- Examples are now general patterns, and country-specific notes are optional.
 - README now explains why the add-on exists, what is inside, and how it works.
 - Go-to-market steps are grouped by stage and offered one or two at a time.
 - Replaced the "Would you keep playing?" question, which invited polite answers.

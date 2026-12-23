@@ -7,14 +7,17 @@ review) and turning their feedback into clear next steps.
 - **Pick one focus:** What question is this test answering? (e.g. *"Can a new
   player finish Level 1 without me explaining the controls?"*)
 - **Write the pass mark before the test.** Decide what result would count as
-  success, so you cannot move the goal afterwards. Example: *"4 of 5 players
-  finish Level 1 without help."* Test one risky assumption at a time.
+  success, so you cannot move the goal afterwards. Use the form *"[how many] of [testers] can [do what] without help."*
+  Test one risky assumption at a time.
 - **Freeze the test build:** Share one stable build (e.g. `0.2-playtest` on
   itch.io) and note its version number so feedback maps to the exact build.
-- **Find testers in your own circle first:** classmates, course or jam
-  participants, club members. Ask politely, say how long it takes, and accept a
+- **Find testers in your own circle first:** friends, game jam
+  participants, community members. Ask politely, say how long it takes, and accept a
   no. Prefer people who resemble the target player; close friends tend to be
   kind.
+- **Testers under 18:** ask a parent or the school first, collect no names or
+  contact details, and let them stop at any time. Check the privacy rules of
+  their country before recording a screen, voice, or face.
 - **Use three circles, and expect something different from each:**
 
   | Circle | Good for | Watch out for |
@@ -70,10 +73,9 @@ Sort every observation into one of four buckets before touching code:
 
 **Turn each important observation into a decision in three steps:**
 
-1. **What did I see?** Only the behavior: *"Three of five players walked past the
-   ladder twice."*
-2. **What could it mean?** Write at least two explanations: they did not notice
-   it, or they were exploring on purpose. Ask the player which one fits.
+1. **What did I see?** Only the behavior: who did what, where, and how often.
+2. **What could it mean?** Write at least two explanations, such as not
+   noticing something or exploring on purpose. Ask the player which one fits.
 3. **What will I try?** One small change, and what you expect to see next time.
 
 **Lost or curious?** If players hesitate but work it out and enjoy it, leave the
