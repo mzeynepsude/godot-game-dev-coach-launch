@@ -4,9 +4,11 @@
 [![License](https://img.shields.io/badge/license-MIT-green)](LICENSE)
 [![Requires](https://img.shields.io/badge/extends-godot--game--dev--coach-478cbf)](https://github.com/mzeynepsude/godot-game-dev-coach)
 
-> **Durum / Status:** Bu depo şu an **özel (private) taslak** aşamasındadır.
-> İçerik geliştirilip gerçek bir oyun üzerinde denendikten sonra `v1.0.0` olarak
-> açılacaktır.
+> **Durum:** Herkese açık **taslak** (`v0.1.0`). Kullanabilirsin, ama içerik
+> değişebilir. Gerçek bir yayında denendikten sonra `v1.0.0` olacak.
+>
+> **Status:** Public **draft** (`v0.1.0`). You can use it, but the content may
+> change. It becomes `v1.0.0` after it has been tried in a real release.
 
 ## 🇹🇷 Türkçe
 
