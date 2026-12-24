@@ -17,8 +17,8 @@ license: MIT
 
 *Version 0.1.0 (Draft) · MIT License · Optional add-on for [godot-game-dev-coach](https://github.com/mzeynepsude/godot-game-dev-coach)*
 
-> **Status: `[DRAFT]`** — Early structure awaiting full content development and
-> real-project testing. Do not publish publicly until reviewed and tested.
+> **Status: `[DRAFT]`** — Public draft. It has not been tried in a real release
+> yet, so its content may change.
 
 This add-on extends **Godot Game Dev Coach** once a game moves beyond an early
 prototype into **audience clarity, structured playtesting, marketing, and web /
