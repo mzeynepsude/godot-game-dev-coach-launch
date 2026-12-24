@@ -52,4 +52,5 @@ Bu dosya geliştirme sürecindeki açık adımları tutar (yayına açmadan önc
 - [ ] Kredi verilen herkese yayın öncesi haber ver, adının ve linkinin yazılmasına onay al.
 - [x] README'ye "Bu kişiler projeyi onaylamış sayılmaz" notu eklendi
 - [ ] Yayından önce slayt veya skill metni kopyalanmadığını son kez kontrol et.
-- [ ] Repo hazır olunca `private → public` yap, `v1.0.0` etiketle ve ana `godot-game-dev-coach` README'sindeki DLC linkini ekle.
+- [x] Repo herkese açıldı (2026-12-24, `v0.1.0` taslak olarak)
+- [ ] Gerçek yayın ve 5 kişilik test denemelerinden sonra `v1.0.0` etiketle.
