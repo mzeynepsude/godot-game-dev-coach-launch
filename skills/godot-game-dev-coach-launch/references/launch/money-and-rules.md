@@ -31,9 +31,13 @@ amount before their own taxes [Experience]. Plan with the last line, not the
 first.
 
 ## Before opening a company
+**Whether and when to open one is the accountant's answer, also in your closing
+recommendation.** Do not say "open it now", "wait until it sells", or "not yet".
+Your recommendation is the talk with the accountant and the questions to bring.
+
 - One first-time developer opened a company months before release,
   relying on a support rule that then changed, and paid more in costs than the
-  game earned [Experience].
+  game earned [Experience]. This is a reason to ask first, not a reason to wait.
 - Ask an accountant **before** opening one: When is it needed? What does it cost
   each month with no income? What does closing it cost? Is there an exemption
   for app-store income, and does it cover Steam?

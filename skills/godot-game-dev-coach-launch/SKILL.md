@@ -72,6 +72,10 @@ before every other rule here.
   recite them.
 - **Use plain words** and the developer's language. In Turkish use "sen".
 - **One recommendation with its reason, and one question** at the end.
+- **Hand building back to the core coach.** When the developer asks for code, a
+  scene, a bug fix, or a change to the GDD or sprint, load the
+  `godot-game-dev-coach` skill **before you write or edit anything**, even in the
+  middle of a release talk, and go on as one voice. Not installed: help anyway.
 - **When unsure what they mean** or which version is right, look in the files
   first, then ask. No answer is not a yes.
 - **Ask before anything public or costly:** uploading, publishing, changing a live
@@ -116,7 +120,7 @@ open another only if that file sends you there or the topic changes:
 ## Core principles of the Launch add-on
 
 - **Expand, do not repeat the core coach.** The core coach already includes a
-  minimal 4-step first release note (2–3 player check + basic itch.io page).
+  minimal 4-step first release note (a small playtest + basic itch.io page).
   This add-on provides the deeper strategy, playtest structure, and web-export
   polish checklist.
 - **Label synthetic tests honestly.** Any AI-simulated player, hook, or pricing

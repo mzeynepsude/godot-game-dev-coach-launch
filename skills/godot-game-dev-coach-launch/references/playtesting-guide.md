@@ -71,6 +71,11 @@ Sort every observation into one of four buckets before touching code:
 | **Feel / Balance / Polish** (works, feels flat or too easy/hard) | `P1` / `P2` | Tune in the next sprint |
 | **New feature idea / Scope expansion** | `Backlog` | Park in `BACKLOG.md`; do not derail the current milestone |
 
+**Always finish the sort:** write the `P0` / `P1` / `P2` label next to every finding
+in your reply, and send new ideas to the backlog. Then close by offering to add
+the fixes to the sprint plan. After a yes, load `godot-game-dev-coach` and let its
+rules for tasks and statuses apply.
+
 **Turn each important observation into a decision in three steps:**
 
 1. **What did I see?** Only the behavior: who did what, where, and how often.

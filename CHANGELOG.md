@@ -7,11 +7,15 @@ All notable changes to this add-on are documented here. The format follows
 ## [Unreleased]
 
 ### Fixed
+- Requests for code, scenes, or sprint changes go back to the core coach.
+- Playtest results get a `P0` / `P1` / `P2` label and an offer to add the fixes to
+  the sprint plan.
 - Gate 3: an export or store-page answer now closes with an offer to check the
   build and the page, also when the core coach was not opened.
 
 ### Added
-- Eval scenarios 05–07 for the three gate moments.
+- Eval scenarios 05–07 for the three gate moments, 08–09 for the way back to the
+  core coach.
 - `references/launch/`: a decision tree (`launch-map.md`) with branches for Steam,
   itch.io, Google Play, release readiness, launch week, and money and rules.
   Official rules, developer experience, and unclear points are labeled
