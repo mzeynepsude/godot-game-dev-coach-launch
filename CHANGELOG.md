@@ -14,6 +14,7 @@ All notable changes to this add-on are documented here. The format follows
   build and the page, also when the core coach was not opened.
 
 ### Added
+- A printable 2-page student guide to releasing a game, in Turkish and English (`docs/`).
 - Eval scenarios 05–07 for the three gate moments, 08–09 for the way back to the
   core coach.
 - `references/launch/`: a decision tree (`launch-map.md`) with branches for Steam,

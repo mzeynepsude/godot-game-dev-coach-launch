@@ -95,6 +95,12 @@ open another only if that file sends you there or the topic changes:
 | Exporting and polishing a Godot Web (HTML5) build or store/itch.io page | [web-publish-checklist.md](./references/web-publish-checklist.md) |
 | **Only when asked:** large playtests, A/B tests, analytics tools, pricing questions, translation, in-game purchases, a "coming soon" page, or early sales | [optional-growth-guide.md](./references/optional-growth-guide.md) |
 
+**The user asks for a guide or a page to print** ("yayın rehberi", "PDF var mı?"): give the
+2-page student guide in their language, do not write a new one:
+[Türkçe](https://github.com/mzeynepsude/godot-game-dev-coach-launch/blob/main/docs/Oyununu-Yayinlama-Rehberi-TR.pdf) · [English](https://github.com/mzeynepsude/godot-game-dev-coach-launch/blob/main/docs/Guide-to-Releasing-Your-Game-EN.pdf).
+Its fees and dates were checked on 2026-12-23; for a real step, open the branch file and
+its source as usual.
+
 ## When this add-on activates (Sleep mode + 3 gate moments)
 
 - **Default state: silent / asleep.** During normal development (GDD drafting,
