@@ -14,6 +14,8 @@ All notable changes to this add-on are documented here. The format follows
   build and the page, also when the core coach was not opened.
 
 ### Added
+- **Playtest notes** are saved in `production/qa/playtests/`, and the web export step now
+  recommends that someone else plays the build first.
 - **Godot 4.8:** web, Android and release checks now cover the built-in fullscreen
   shortcut, the Android SDK setup, .NET 10, and changing the Godot version late.
 - A printable 2-page student guide to releasing a game, in Turkish and English (`docs/`).
