@@ -69,6 +69,8 @@ cevaplar.
 | [Çıkış haritası](./skills/godot-game-dev-coach-launch/references/launch/launch-map.md) | Steam, itch.io veya Google Play seçimi, mağaza kuralları, son kontroller, yayın günü, ilk hafta, yorumlar, gelir ve sözleşme soruları. Yalnızca ihtiyacın olan dalı açar |
 | [Opsiyonel büyüme rehberi](./skills/godot-game-dev-coach-launch/references/optional-growth-guide.md) | Fiyat, çeviri, "yakında" sayfası, erken satış, ölçüm araçları ve büyük testler |
 
+**Öğrenciler için 2 sayfalık rehber (yazdırılabilir):** [Türkçe PDF](./docs/Oyununu-Yayinlama-Rehberi-TR.pdf) · [English PDF](./docs/Guide-to-Releasing-Your-Game-EN.pdf)
+
 ### Nasıl çalışır?
 
 1. **Sessizce bekler.** Sen kod yazarken pazarlama konusu açmaz.
@@ -148,6 +150,8 @@ players**.
 | [Web publishing checklist](./skills/godot-game-dev-coach-launch/references/web-publish-checklist.md) | Check title, icon, loading, screen size, and controls before a Godot 4 browser release |
 | [Launch map](./skills/godot-game-dev-coach-launch/references/launch/launch-map.md) | Choose Steam, itch.io, or Google Play; check store rules and readiness; plan launch day, the first week, reviews, income, and contract questions. Opens only the branch you need |
 | [Optional growth guide](./skills/godot-game-dev-coach-launch/references/optional-growth-guide.md) | Pricing, translation, "coming soon" page, early sales, analytics tools, and larger tests |
+
+**Printable 2-page student guide:** [English PDF](./docs/Guide-to-Releasing-Your-Game-EN.pdf) · [Türkçe PDF](./docs/Oyununu-Yayinlama-Rehberi-TR.pdf)
 
 ### How does it work?
 
