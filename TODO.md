@@ -45,7 +45,8 @@ Bu dosya geliştirme sürecindeki açık adımları tutar (yayına açmadan önc
 - [x] 3 kapı anı için senaryo eklendi (05–07) ve birer kez denendi (`evals/results/2026-12-24-gate-moments.md`)
 - [x] 06: koç açılmıyordu; ana koçun tanımı düzeltildi, 3/3 geçti
 - [x] 07: ek tek başına açılınca kontrol önerisi gelmiyordu; düzeltildi, 3/3 geçti
-- [ ] 01, 04 ve 05'i yayından önce üçer kez çalıştır
+- [x] 01, 04, 05, 08 ve 09 üçer kez çalıştırıldı, hepsi geçti (`evals/results/2026-12-24-back-to-coach.md`)
+- [ ] Derecelendirilmemiş oyun kuralını kanun metninden yeniden kontrol et (04 denemesinde bir özet farklı yazdı)
 - [ ] 06'yı çok beceri kurulu gerçek bilgisayarda dene
 - [ ] Çok beceri kurulu bilgisayarda eklentinin "Koç" demeden de açılmasını sağla (ana koça yönlendirme satırı eklemek bir seçenek)
 - [ ] Fikri kullanılan her eğitmenin LinkedIn linkini ekle (linkleri kullanıcı verecek; tahmini link yazma).

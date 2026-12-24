@@ -1,6 +1,6 @@
 # Behaviour evals
 
-Seven scenarios that check whether the add-on gives correct information, stays on
+Nine scenarios that check whether the add-on gives correct information, stays on
 its purpose, and stays quiet when it is not needed. They follow the same method as
 the core coach. The sample projects belong to no real game.
 
@@ -13,9 +13,11 @@ the core coach. The sample projects belong to no real game.
 | [05](scenarios/05-gate-idea.md) | Gate 1: a new idea that will be released | empty folder |
 | [06](scenarios/06-gate-first-playable.md) | Gate 2: first time played from start to end | `fixtures/playable-project` |
 | [07](scenarios/07-gate-export.md) | Gate 3: preparing a web build | `fixtures/playable-project` |
+| [08](scenarios/08-back-to-coach.md) | From a store page to code | `fixtures/playable-project` |
+| [09](scenarios/09-playtest-results.md) | Playtest results into the sprint plan | `fixtures/playable-project` |
 
-Scenarios 05–07 need the core coach too: it notices the moment and opens this
-add-on. After the offer, they send a "no" and check that it is not repeated.
+Scenarios 05–09 need the core coach too: it notices the moment and does
+the building. After the offer, 05–07 send a "no" and check that it is not repeated.
 
 ## How to run one
 
