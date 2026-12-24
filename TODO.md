@@ -1,4 +1,4 @@
-# Yapılacaklar — Launch & Marketing DLC (`v0.1.0 → v1.0.0`)
+# Yapılacaklar — Launch & Marketing DLC (`v0.2.0 → v1.0.0`)
 
 Bu dosya geliştirme sürecindeki açık adımları tutar (yayına açmadan önce temizlenecek veya güncellenecek).
 

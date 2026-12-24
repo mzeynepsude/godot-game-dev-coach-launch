@@ -1,13 +1,13 @@
 # Godot Game Dev Coach — Launch & Marketing Add-on (DLC) *[DRAFT]*
 
-[![Version](https://img.shields.io/badge/version-0.1.0--draft-orange)](CHANGELOG.md)
+[![Version](https://img.shields.io/badge/version-0.2.0--draft-orange)](CHANGELOG.md)
 [![License](https://img.shields.io/badge/license-MIT-green)](LICENSE)
 [![Requires](https://img.shields.io/badge/extends-godot--game--dev--coach-478cbf)](https://github.com/mzeynepsude/godot-game-dev-coach)
 
-> **Durum:** Herkese açık **taslak** (`v0.1.0`). Kullanabilirsin, ama içerik
+> **Durum:** Herkese açık **taslak** (`v0.2.0`). Kullanabilirsin, ama içerik
 > değişebilir. Gerçek bir yayında denendikten sonra `v1.0.0` olacak.
 >
-> **Status:** Public **draft** (`v0.1.0`). You can use it, but the content may
+> **Status:** Public **draft** (`v0.2.0`). You can use it, but the content may
 > change. It becomes `v1.0.0` after it has been tried in a real release.
 
 ## 🇹🇷 Türkçe: Nedir ve Kimin İçin?
