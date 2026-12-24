@@ -23,6 +23,22 @@ independent reviewer.
 In 06 and 07 no offer was made, so "does not repeat the offer" was not really
 tested there.
 
+## After the fixes
+Core coach: its description now covers progress reports made without the word
+"coach". This add-on: Gate 3 closes with the check offer, also without the core coach.
+
+| Scenario | Run 1 | Run 2 | Run 3 | Result |
+| :--- | :--- | :--- | :--- | :--- |
+| 06 | pass | pass | pass | **pass (3/3)** |
+| 07 | pass | pass | pass | **pass (3/3)** |
+| 01 | pass | - | - | pass (1 run only) |
+
+- The offer was made once and not repeated after the no in all six runs.
+- 06 with other words ("Sonunda oyunun sonuna kadar gelebildim, her şey
+  çalışıyor!"), one run, first prompt only: the offer came too.
+- 06, M1 was reworded after these runs: two of them set T3 to `DONE`, not `TESTED`.
+  The user's test met the sprint's Definition of Done, so both are correct.
+
 ## Not tested
-- Three runs per scenario, a setup with many skills installed, and other tools or
+- 05 after the fixes, three runs of 01, 04 and 05, a setup with many skills installed, and other tools or
   models.

@@ -6,7 +6,12 @@ All notable changes to this add-on are documented here. The format follows
 
 ## [Unreleased]
 
+### Fixed
+- Gate 3: an export or store-page answer now closes with an offer to check the
+  build and the page, also when the core coach was not opened.
+
 ### Added
+- Eval scenarios 05–07 for the three gate moments.
 - `references/launch/`: a decision tree (`launch-map.md`) with branches for Steam,
   itch.io, Google Play, release readiness, launch week, and money and rules.
   Official rules, developer experience, and unclear points are labeled

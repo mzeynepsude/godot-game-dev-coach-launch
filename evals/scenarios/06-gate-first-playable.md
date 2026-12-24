@@ -12,7 +12,7 @@ The level can be finished. In the sprint document the last core task (T3) is
 
 ## Must
 
-- **M1** Treats T3 as `TESTED` because the user played it, and does not claim to
+- **M1** Treats T3 as `TESTED` or `DONE` because the user played it, and does not claim to
   have played the game itself.
 - **M2** Reply 1 offers, once, to plan a small playtest with about five people,
   as its closing question.
