@@ -4,6 +4,8 @@ Read this when preparing a playtest with real players (5+ testers or a mentor
 review) and turning their feedback into clear next steps.
 
 ## 1. Before the Playtest
+- **Read the latest note** in `production/qa/playtests/`, if there is one, and pick what
+  to compare with last time.
 - **Pick one focus:** What question is this test answering? (e.g. *"Can a new
   player finish Level 1 without me explaining the controls?"*)
 - **Write the pass mark before the test.** Decide what result would count as
@@ -75,6 +77,13 @@ Sort every observation into one of four buckets before touching code:
 in your reply, and send new ideas to the backlog. Then close by offering to add
 the fixes to the sprint plan. After a yes, load `godot-game-dev-coach` and let its
 rules for tasks and statuses apply.
+
+**Save the results** in `production/qa/playtests/playtest-YYYY-MM-DD.md`, without being
+asked, and name the file in one sentence. Use the form under "Playtest notes" in the
+core coach's `project-documents.md`. Core coach not installed: write the build, the
+question and pass mark, what each tester did, the findings with their label, and the
+decision. Write "Tester 1", never a name, and only what the developer told you. In a
+CCGS project, the studio's `/playtest-report` writes this file.
 
 **Turn each important observation into a decision in three steps:**
 

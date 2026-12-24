@@ -9,6 +9,9 @@ itch.io / a web page.
 > in our own words specifically for Godot 4 Web exports.
 
 ## 0. Before You Export
+- [ ] **Someone else has played this build** from start to end, without help. If not, try
+  it with one person first ([playtesting-guide.md](./playtesting-guide.md)).
+
 Checked 2026-12-24 for Godot 4.8 in the [Godot web export guide](https://docs.godotengine.org/en/4.8/tutorials/export/exporting_for_web.html):
 - [ ] **Renderer:** the web build uses Compatibility. Forward+ and Mobile do not
   run there, so check how the game looks early.

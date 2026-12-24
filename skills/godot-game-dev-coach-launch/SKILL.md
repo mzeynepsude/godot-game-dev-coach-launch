@@ -90,7 +90,7 @@ open another only if that file sends you there or the topic changes:
 | When | Read |
 | :--- | :--- |
 | Positioning, player insight, value proposition, design-thinking discovery, pricing, or go-to-market planning | [product-strategy-draft.md](./references/product-strategy-draft.md) |
-| Planning structured playtests or synthesizing player feedback | [playtesting-guide.md](./references/playtesting-guide.md) |
+| Planning structured playtests, or sorting and saving player feedback | [playtesting-guide.md](./references/playtesting-guide.md) |
 | Releasing on Steam, itch.io, or Google Play; choosing a date; launch day, first week, reviews, patches; tax or contract questions | [launch-map.md](./references/launch/launch-map.md), which leads to **one** branch file |
 | Exporting and polishing a Godot Web (HTML5) build or store/itch.io page | [web-publish-checklist.md](./references/web-publish-checklist.md) |
 | **Only when asked:** large playtests, A/B tests, analytics tools, pricing questions, translation, in-game purchases, a "coming soon" page, or early sales | [optional-growth-guide.md](./references/optional-growth-guide.md) |
@@ -115,7 +115,10 @@ its source as usual.
   2. **Gate 2 — First playable / demo ready:** Once a playable build exists,
      offer once to plan a structured 5-player playtest.
   3. **Gate 3 — Export / share moment:** When the user prepares a Web export or
-     itch.io / store page, answer with the Godot Web publishing checklist. **Then
+     itch.io / store page, answer with the Godot Web publishing checklist. If neither
+     the user nor `production/qa/playtests/` says that someone else has played the
+     current build, say so in one sentence and recommend that one person tries it
+     first. It is advice, not a block, and not a second question. **Then
      close by offering to check the build and the page before they go out.** That
      offer is the reply's one question: decide smaller things yourself or keep
      them for later. For a full release, offer a launch plan from
