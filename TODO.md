@@ -50,7 +50,6 @@ Bu dosya geliştirme sürecindeki açık adımları tutar (yayına açmadan önc
 - [ ] 06'yı çok beceri kurulu gerçek bilgisayarda dene
 - [ ] Çok beceri kurulu bilgisayarda eklentinin "Koç" demeden de açılmasını sağla (ana koça yönlendirme satırı eklemek bir seçenek)
 - [ ] Fikri kullanılan her eğitmenin LinkedIn linkini ekle (linkleri kullanıcı verecek; tahmini link yazma).
-- [ ] Kredi verilen herkese yayın öncesi haber ver, adının ve linkinin yazılmasına onay al.
 - [x] README'ye "Bu kişiler projeyi onaylamış sayılmaz" notu eklendi
 - [ ] Yayından önce slayt veya skill metni kopyalanmadığını son kez kontrol et.
 - [x] Repo herkese açıldı (2026-12-24, `v0.1.0` taslak olarak)
