@@ -14,6 +14,8 @@ All notable changes to this add-on are documented here. The format follows
   build and the page, also when the core coach was not opened.
 
 ### Added
+- **Godot 4.8:** web, Android and release checks now cover the built-in fullscreen
+  shortcut, the Android SDK setup, .NET 10, and changing the Godot version late.
 - A printable 2-page student guide to releasing a game, in Turkish and English (`docs/`).
 - Eval scenarios 05–07 for the three gate moments, 08–09 for the way back to the
   core coach.
