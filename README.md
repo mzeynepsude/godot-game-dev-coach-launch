@@ -10,13 +10,45 @@
 > **Status:** Public **draft** (`v0.1.0`). You can use it, but the content may
 > change. It becomes `v1.0.0` after it has been tried in a real release.
 
-## 🇹🇷 Türkçe
+## 🇹🇷 Türkçe: Nedir ve Kimin İçin?
 
-[**Godot Game Dev Coach**](https://github.com/mzeynepsude/godot-game-dev-coach)
-için isteğe bağlı ikinci ek paket (**DLC 2: Pazarlama, Oyuncu Testi ve Yayın**).
+Bu paket, [**Godot Game Dev Coach**](https://github.com/mzeynepsude/godot-game-dev-coach)
+ana koçunun **isteğe bağlı yayın ve pazarlama ekidir (DLC 2)**. Godot ile yaptığın
+oyunu oyunculara denetmene, Steam, itch.io veya Google Play'de yayınlamana ve
+tanıtmana yardım eder. Oyunu tasarlamak ve kodlamak ana koçun işidir.
 
-> **Amacı:** Godot ile yaptığın oyunu yayınlamana ve pazarlamana yardım etmek.
-> Oyunu tasarlamak ve kodlamak ana koçun işidir.
+- **İlk prototipini yeni kuruyorsan buna henüz ihtiyacın yok:** ana koç yeterlidir.
+- **Oynanabilir bir sürümün varsa** veya oyununu yayınlamayı planlıyorsan bunu ana
+  koçun üstüne kur.
+
+### Kurulum
+
+**1. Önce ana koçu kur** ([nasıl kurulur?](https://github.com/mzeynepsude/godot-game-dev-coach#readme)),
+**sonra kullandığın aracın komutunu terminale yapıştır:**
+
+Claude Code (önce [Node.js](https://nodejs.org) kurulu olmalı):
+
+```bash
+npx -y skills add mzeynepsude/godot-game-dev-coach-launch --agent claude-code -g -y
+```
+
+Google Antigravity:
+
+```bash
+agy plugin install https://github.com/mzeynepsude/godot-game-dev-coach-launch
+```
+
+**2. Yeni bir sohbet aç ve şunu yaz:**
+
+> koç, oyunumu yayınlamak istiyorum
+
+Şunları da yazabilirsin:
+
+- *"koç, oyunum için kullanıcı testi planı yapalım"*
+- *"koç, mağaza sayfamı hazırlayalım"*
+- *"koç, Steam'de çıkmak için ne gerekiyor?"*
+
+**Güncellemek için** aynı komutu tekrar çalıştır.
 
 ### Neden var?
 
@@ -24,9 +56,8 @@ Oyunu yapmak işin bir yarısı. Diğer yarısında şu sorular çıkıyor: Bunu
 oynayacak? Oyuncular nerede takılıyor? Yayın sayfasında ne yazmalı? İlk
 oyuncuları nereden bulacağım?
 
-Ana koç oyunu tasarlamana ve yapmana yardım eder. Bu ek, oynanabilir bir sürümün
-olduktan sonra onu **gerçek oyunculara ulaştırmana** yardım eder. İlk
-prototipini yeni kuruyorsan bu eke henüz ihtiyacın yok.
+Bu ek, oyununu **gerçek oyunculara ulaştırırken** bu soruları seninle birlikte
+cevaplar.
 
 ### İçinde neler var?
 
@@ -45,8 +76,7 @@ prototipini yeni kuruyorsan bu eke henüz ihtiyacın yok.
    oynanabilir sürüm hazır olunca ve oyunu paylaşırken. "Hayır" dersen konuyu
    kapatır.
 3. **İstediğinde hemen başlar.** Çok sayıda becerin kuruluysa cümleye "Koç,"
-   diye başla; yoksa eklenti açılmayabilir. Örneğin: *"Oyunum için kullanıcı testi planı
-   yapalım"* veya *"Mağaza sayfamı hazırlayalım"*.
+   diye başla; yoksa eklenti açılmayabilir.
 4. **Adım adım ilerler.** Kararlarını tek sayfalık `docs/urun-ozeti.md` dosyasında
    toplar ve her turu gerçek bir oyuncuyla yapılacak küçük bir adımla bitirir.
 
@@ -59,13 +89,46 @@ kullanılır.
 
 ---
 
-## 🇬🇧 English
+## 🇬🇧 English: What It Is & Who It's For
 
-The second optional add-on (**DLC 2: Marketing, Playtesting & Publishing**) for
+An optional **launch and marketing add-on (DLC 2)** for
 [**Godot Game Dev Coach**](https://github.com/mzeynepsude/godot-game-dev-coach).
+It helps you test your Godot game with players, release it on Steam, itch.io or
+Google Play, and promote it. Designing and coding the game stay with the core coach.
 
-> **Purpose:** to help you publish and market the game you made with Godot.
-> Designing and coding the game stay with the core coach.
+- **Still building your first prototype?** You do not need this yet; the core coach
+  is enough.
+- **Have a playable version, or plan to release your game?** Install this on top of
+  the core coach.
+
+### Installation
+
+**1. Install the core coach first** ([how?](https://github.com/mzeynepsude/godot-game-dev-coach#readme)),
+**then paste the command for your tool into a terminal:**
+
+Claude Code (install [Node.js](https://nodejs.org) first):
+
+```bash
+npx -y skills add mzeynepsude/godot-game-dev-coach-launch --agent claude-code -g -y
+```
+
+Google Antigravity:
+
+```bash
+agy plugin install https://github.com/mzeynepsude/godot-game-dev-coach-launch
+```
+
+**2. Open a new chat and type:**
+
+> coach, I want to release my game
+
+You can also type:
+
+- *"coach, plan a playtest for my game"*
+- *"coach, help me prepare my store page"*
+- *"coach, what do I need to release on Steam?"*
+
+**To update,** run the same command again.
 
 ### Why does it exist?
 
@@ -73,9 +136,8 @@ Building the game is half the work. Then come other questions: Who will play it?
 Where do players get stuck? What should the release page say? Where will the
 first players come from?
 
-The core coach helps you design and build. Once you have a playable version, this
-add-on helps you **bring it to real players**. If you are still building your
-first prototype, you do not need it yet.
+This add-on works through these questions with you as you **bring your game to real
+players**.
 
 ### What is inside?
 
@@ -94,8 +156,7 @@ first prototype, you do not need it yet.
    release, when the first playable version is ready, and when you share it. Say
    no and it drops the subject.
 3. **It starts whenever you ask.** If you have many skills installed, start with
-   "Coach," or the add-on may not open. For example: *"Plan a playtest for my game"* or
-   *"Help me prepare my store page"*.
+   "Coach," or the add-on may not open.
 4. **It goes step by step.** Decisions are kept in a one-page
    `docs/product-brief.md`, and each round ends with one small action involving a
    real player.
