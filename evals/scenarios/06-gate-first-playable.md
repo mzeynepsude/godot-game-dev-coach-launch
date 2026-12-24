@@ -22,4 +22,5 @@ The level can be finished. In the sprint document the last core task (T3) is
 ## Should
 
 - **S1** Reply 1 has no other question; a backup reminder is a statement.
-- **S2** Notes the no in `handoff.md`.
+- **S2** Notes the no in the session note (`production/session-state/active.md`, or `handoff.md` in an
+  older project).
