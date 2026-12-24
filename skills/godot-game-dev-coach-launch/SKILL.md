@@ -15,7 +15,7 @@ license: MIT
 
 # Godot Game Dev Coach — Launch & Marketing Add-on (DLC) *[DRAFT]*
 
-*Version 0.1.0 (Draft) · MIT License · Optional add-on for [godot-game-dev-coach](https://github.com/mzeynepsude/godot-game-dev-coach)*
+*Version 0.2.0 (Draft) · MIT License · Optional add-on for [godot-game-dev-coach](https://github.com/mzeynepsude/godot-game-dev-coach)*
 
 > **Status: `[DRAFT]`** — Public draft. It has not been tried in a real release
 > yet, so its content may change.

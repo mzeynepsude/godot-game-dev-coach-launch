@@ -6,6 +6,8 @@ All notable changes to this add-on are documented here. The format follows
 
 ## [Unreleased]
 
+## [0.2.0] - 2026-12-24 *(Public Draft)*
+
 ### Fixed
 - Requests for code, scenes, or sprint changes go back to the core coach.
 - Playtest results get a `P0` / `P1` / `P2` label and an offer to add the fixes to
