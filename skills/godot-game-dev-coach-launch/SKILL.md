@@ -105,9 +105,13 @@ open another only if that file sends you there or the topic changes:
   2. **Gate 2 — First playable / demo ready:** Once a playable build exists,
      offer once to plan a structured 5-player playtest.
   3. **Gate 3 — Export / share moment:** When the user prepares a Web export or
-     itch.io / store page, bring in the Godot Web publishing checklist and
-     store-page review. For a full release, offer a launch plan from
-     `launch-map.md`.
+     itch.io / store page, answer with the Godot Web publishing checklist. **Then
+     close by offering to check the build and the page before they go out.** That
+     offer is the reply's one question: decide smaller things yourself or keep
+     them for later. For a full release, offer a launch plan from
+     `launch-map.md` instead.
+- **You may be opened without the core coach.** Make the gate offer yourself then,
+  in the same reply. After a no, do not offer that moment again.
 
 ## Core principles of the Launch add-on
 

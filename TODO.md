@@ -42,7 +42,11 @@ Bu dosya geliştirme sürecindeki açık adımları tutar (yayına açmadan önc
 ## Deneme & Yayın (`v1.0.0`)
 - [x] İlk yerel deneme gerçek bir Godot oyununun çıkış planında yapıldı.
 - [x] 4 eval senaryosu yazıldı ve çalıştırıldı (`evals/results/2026-12-23-v0.1.0.md`)
-- [ ] 3 kapı anı için senaryo ekle; 01 ve 04'ü yayından önce üçer kez çalıştır
+- [x] 3 kapı anı için senaryo eklendi (05–07) ve birer kez denendi (`evals/results/2026-12-24-gate-moments.md`)
+- [x] 06: koç açılmıyordu; ana koçun tanımı düzeltildi, 3/3 geçti
+- [x] 07: ek tek başına açılınca kontrol önerisi gelmiyordu; düzeltildi, 3/3 geçti
+- [ ] 01, 04 ve 05'i yayından önce üçer kez çalıştır
+- [ ] 06'yı çok beceri kurulu gerçek bilgisayarda dene
 - [ ] Çok beceri kurulu bilgisayarda eklentinin "Koç" demeden de açılmasını sağla (ana koça yönlendirme satırı eklemek bir seçenek)
 - [ ] Fikri kullanılan her eğitmenin LinkedIn linkini ekle (linkleri kullanıcı verecek; tahmini link yazma).
 - [ ] Kredi verilen herkese yayın öncesi haber ver, adının ve linkinin yazılmasına onay al.
