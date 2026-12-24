@@ -15,6 +15,14 @@ Checked 2026-12-23.
 more than 12 people, choose ones who will really open the game, and record their
 feedback; the application asks about it.
 
+## Building with Godot 4.8
+Checked 2026-12-24 [6].
+- **Project → Setup Android Build...** can download the Android and Java SDKs.
+- Google Play needs an AAB file, which needs Godot's Gradle build, signed with your
+  own release key. Back up that key and its password outside the project folder.
+- Upgrading from 4.7 with your own changes under `res://android/build`: the folders
+  moved. See the upgrade guide [7].
+
 ## Forms to complete
 - [ ] Privacy policy on a public web page and inside the game, **even if no data
       is collected** [3]
@@ -36,3 +44,5 @@ data even when your own code does not.
 3. https://support.google.com/googleplay/android-developer/answer/9859455
 4. https://support.google.com/googleplay/android-developer/answer/10787469
 5. https://support.google.com/googleplay/android-developer/answer/9893335
+6. https://docs.godotengine.org/en/4.8/tutorials/export/exporting_for_android.html
+7. https://docs.godotengine.org/en/4.8/tutorials/migrating/upgrading_to_godot_4.8.html

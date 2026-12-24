@@ -16,6 +16,14 @@ Use before submitting a build. Fix blockers first; the rest is a choice.
 - [ ] Every asset has a clear license (see the rights check in
       [../product-strategy-draft.md](../product-strategy-draft.md)).
 
+## Godot version
+- Do not change the Godot version just before a release. If you must, play the whole
+  game again and open an old save.
+- The export templates must match the editor's version exactly.
+- C# games made with Godot 4.8 need the .NET 10 SDK to build.
+- What 4.8 changed:
+  [official upgrade guide](https://docs.godotengine.org/en/4.8/tutorials/migrating/upgrading_to_godot_4.8.html).
+
 ## Performance
 - Test on the weakest computer or phone you can borrow, not only your own.
 - Compare the full game with the demo. One Godot developer's full game ran worse
@@ -26,7 +34,10 @@ Use before submitting a build. Fix blockers first; the rest is a choice.
 ## Settings players expect
 - [ ] pause menu and a way to quit
 - [ ] separate music and effects volume
-- [ ] window size or fullscreen
+- [ ] window size or fullscreen. Godot 4.8 switches fullscreen with `Alt+Enter` by
+      itself; check that the settings menu still shows the right state
+- [ ] menus work with keyboard and gamepad; new Godot 4.8 projects move between
+      buttons in a new way
 - [ ] **changeable keys**; a player with another keyboard layout may be stuck
 - [ ] all settings are remembered
 

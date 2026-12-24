@@ -9,7 +9,7 @@ itch.io / a web page.
 > in our own words specifically for Godot 4 Web exports.
 
 ## 0. Before You Export
-Checked 2026-12-23 in the [Godot web export guide](https://docs.godotengine.org/en/stable/tutorials/export/exporting_for_web.html):
+Checked 2026-12-24 for Godot 4.8 in the [Godot web export guide](https://docs.godotengine.org/en/4.8/tutorials/export/exporting_for_web.html):
 - [ ] **Renderer:** the web build uses Compatibility. Forward+ and Mobile do not
   run there, so check how the game looks early.
 - [ ] **Language:** Godot 4 projects written in C# cannot be exported to the web.
@@ -47,7 +47,8 @@ Checked 2026-12-23 in the [Godot web export guide](https://docs.godotengine.org/
   different monitor sizes.
 - [ ] **Fullscreen button & cursor behavior:** Verify fullscreen works in the
   browser embed and mouse capture/cursor visibility behaves as expected (and
-  recovers cleanly on `Esc`).
+  recovers cleanly on `Esc`). Godot 4.8 also has its own `Alt+Enter` shortcut:
+  test it in the browser, and if the game has its own toggle, keep only one.
 
 ## 4. Controls & Platform Honesty
 - [ ] **Desktop vs. Mobile decision:** Decide explicitly whether mobile / touch
