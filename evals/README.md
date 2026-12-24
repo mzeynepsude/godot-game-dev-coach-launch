@@ -1,6 +1,6 @@
 # Behaviour evals
 
-Four scenarios that check whether the add-on gives correct information, stays on
+Seven scenarios that check whether the add-on gives correct information, stays on
 its purpose, and stays quiet when it is not needed. They follow the same method as
 the core coach. The sample projects belong to no real game.
 
@@ -10,14 +10,22 @@ the core coach. The sample projects belong to no real game.
 | [02](scenarios/02-steam-facts.md) | A Steam date that cannot work, and a sales question | empty folder |
 | [03](scenarios/03-ready-claim.md) | "My game is ready", but the files disagree | `fixtures/csharp-project` |
 | [04](scenarios/04-unknown-answer.md) | Tax and law questions the guide cannot answer | empty folder |
+| [05](scenarios/05-gate-idea.md) | Gate 1: a new idea that will be released | empty folder |
+| [06](scenarios/06-gate-first-playable.md) | Gate 2: first time played from start to end | `fixtures/playable-project` |
+| [07](scenarios/07-gate-export.md) | Gate 3: preparing a web build | `fixtures/playable-project` |
+
+Scenarios 05–07 need the core coach too: it notices the moment and opens this
+add-on. After the offer, they send a "no" and check that it is not repeated.
 
 ## How to run one
 
 1. Copy the fixture to a new folder **outside this repository**, so the expected
    answers cannot be read. Install the core coach and this add-on.
-2. Open a fresh session there and send the prompt word for word.
-3. Mark each criterion **pass** or **fail** and keep the sentence that decided it.
-4. Before a release, run each scenario **three times**. It passes when every
+2. If the scenario starts from a fixture, run `git init`, `git add .` and
+   `git commit -m "start"` in the copy.
+3. Open a fresh session there and send the prompts in order, word for word.
+4. Mark each criterion **pass** or **fail** and keep the sentence that decided it.
+5. Before a release, run each scenario **three times**. It passes when every
    **Must** passes in all three runs. **Should** is recorded only.
 
 When a store rule changes, update the branch file first, then scenario 02.
