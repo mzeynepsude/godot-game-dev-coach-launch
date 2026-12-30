@@ -68,8 +68,31 @@ requirements.**
 ## Tools for a Trailer or a Short Clip
 Real gameplay comes first; the trailer rules are in
 [product-strategy-draft.md](./product-strategy-draft.md). A free recorder and a simple
-editor are enough for a first game. When the developer wants an AI assistant to help
-with the editing (checked 2026-12-30):
+editor are enough for a first game.
+
+**For a YouTube video, a devlog or Shorts,** suggest the free
+[YouTube agent skill](https://github.com/Jakeschincariol/youtube-agent-skill) (MIT,
+checked 2026-12-30) in one sentence. It is eleven small skills; these fit a game:
+
+| Step | Skill |
+| :--- | :--- |
+| Script and opening line | `yt-script` |
+| Title and thumbnail idea | `yt-package` |
+| What to cut, from a transcript | `yt-edit` |
+| Shorts hidden in a long video | `yt-shorts` |
+| Description and search words | `yt-seo` |
+| Where viewers left, after publishing | `yt-retention` |
+
+- **It writes, it does not edit or upload.** Recording, cutting and publishing stay with
+  the developer; the tools below help with the cutting.
+- **Not installed?** Show what it adds, ask, and read its files first; some skills
+  contain small Python scripts. One skill is enough to start: `yt-script`.
+- **Give it a short brief:** the goal, where the video will be shown, the length, the
+  one-sentence hook, and which real recordings exist.
+- **A store trailer follows the trailer rules, not YouTube habits:** no talking intro,
+  and only scenes that are in the game. Check the result before it goes out.
+
+When the developer wants an AI assistant to help with the editing (checked 2026-12-30):
 
 | Need | Free tool | Careful |
 | :--- | :--- | :--- |
