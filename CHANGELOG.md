@@ -9,6 +9,12 @@ All notable changes to this add-on are documented here. The format follows
 ### Added
 - **Where players stop:** look at the first ten minutes first, and compare the levels with
   each other. Inspired by a video by [@whitepantsgames](https://www.instagram.com/whitepantsgames/).
+- **Protecting the game files:** keep passwords and private API keys out of the build, and
+  what Godot's `.pck` encryption can and cannot do.
+- **Making a game video:** for a YouTube video, a devlog or Shorts the coach suggests the free
+  [YouTube agent skill](https://github.com/Jakeschincariol/youtube-agent-skill) and says which
+  of its parts fit a game. Found through a video by
+  [@topulyurt](https://www.instagram.com/topulyurt/).
 - **Optional, only when asked:** ads that the player starts, and free tools for a trailer
   or a short clip (Godot Movie Maker, FFmpeg, Whisper, HyperFrames). The tool list is
   inspired by a video by [@umutcoskuncodes](https://www.instagram.com/umutcoskuncodes/).

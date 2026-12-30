@@ -8,6 +8,7 @@ description: >-
   Gives source-checked store rules. Triggers: "oyunumu yayınlamak", "Steam'de
   çıkarmak", "oyunum hazır", "yayınlayalım", "kaç tane satarım", "oyun
   pazarlama", "mağaza sayfası", "çıkış planı", "kullanıcı testi", "oyun kanunu",
+  "oyun videosu", "fragman",
   "launch plan", "publish my game". Not for coding, scenes, GDD or sprints.
   Launch add-on for Godot Game Dev Coach.
 license: MIT
@@ -93,6 +94,7 @@ open another only if that file sends you there or the topic changes:
 | Planning structured playtests, or sorting and saving player feedback | [playtesting-guide.md](./references/playtesting-guide.md) |
 | Releasing on Steam, itch.io, or Google Play; choosing a date; launch day, first week, reviews, patches; tax or contract questions | [launch-map.md](./references/launch/launch-map.md), which leads to **one** branch file |
 | Exporting and polishing a Godot Web (HTML5) build or store/itch.io page | [web-publish-checklist.md](./references/web-publish-checklist.md) |
+| The user wants to make a video about the game: trailer, devlog, YouTube video or Short ("oyun videosu", "fragman") | "Tools for a Trailer or a Short Clip" in [optional-growth-guide.md](./references/optional-growth-guide.md) |
 | **Only when asked:** large playtests, A/B tests, analytics tools, pricing questions, translation, in-game purchases, ads inside the game, video tools, a "coming soon" page, or early sales | [optional-growth-guide.md](./references/optional-growth-guide.md) |
 
 **The user asks for a guide or a page to print** ("yayın rehberi", "PDF var mı?"): give the
@@ -161,8 +163,9 @@ its source as usual.
   own words.
 - **First Ten Minutes, Level Comparison & Ads:** Inspired by a video by
   [@whitepantsgames](https://www.instagram.com/whitepantsgames/).
-- **Video Tool List:** Inspired by a video by
-  [@umutcoskuncodes](https://www.instagram.com/umutcoskuncodes/).
+- **Video Tool List:** Inspired by videos by
+  [@umutcoskuncodes](https://www.instagram.com/umutcoskuncodes/) and
+  [@topulyurt](https://www.instagram.com/topulyurt/).
 - **Godot Web Publishing Checklist Inspiration:** Inspired by **Arif Kılıç**
   ([ScratchBox](https://github.com/antrikotveguller/ScratchBox), MIT), adapted
   for Godot 4 Web (HTML5) exports.

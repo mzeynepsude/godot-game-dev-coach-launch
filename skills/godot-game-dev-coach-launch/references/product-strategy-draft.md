@@ -142,6 +142,14 @@ developer is now, and suggest **one or two** next steps from it.
 - **Prepare for copies.** Keep dated proof of your work (Git history, source
   files, early videos) and know where the store accepts infringement reports.
   Copying cannot be fully prevented, so do not promise that it can.
+- **Keep secrets out of the game.** Passwords and private API keys can be taken out of
+  the exported files. Search the project for them before every public build; if one was
+  already published, replace it.
+- **Godot can encrypt the `.pck` file, but a first game rarely needs it.** It only works
+  with export templates you compile yourself, and the key is still inside the game, so it
+  slows people down and does not stop them
+  ([Godot guide](https://docs.godotengine.org/en/stable/engine_details/development/compiling/compiling_with_script_encryption_key.html),
+  checked 2026-12-30).
 - **Pre-launch screen check:** On the smallest supported screen, check text
   readability, touch-target size, and places where a player could get stuck.
   AI can review screenshots, but this is a check, not proof from real players.
