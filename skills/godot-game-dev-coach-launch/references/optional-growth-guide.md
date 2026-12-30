@@ -24,8 +24,8 @@ requirements.**
   winner by numbers.
 
 ## Analytics Tools
-- Named in the training: Google Analytics (browser games), Amplitude, and
-  Microsoft Clarity. None has been tried with a Godot game in this project:
+- Named in the training: Google Analytics (browser games; may be paid),
+  Amplitude (may be paid), and Microsoft Clarity. None has been tried with a Godot game in this project:
   check current Godot support, price, and data location first.
 - First answer the three data questions in
   [product-strategy-draft.md](./product-strategy-draft.md). For a first game, a
@@ -98,8 +98,8 @@ When the developer wants an AI assistant to help with the editing (checked 2026-
 | :--- | :--- | :--- |
 | A smooth recording of a prepared scene | Godot's Movie Maker mode ([guide](https://docs.godotengine.org/en/stable/tutorials/animation/creating_movies.html)) | Not made for recording live play; use a screen recorder for that |
 | Cut, join, change the format | [FFmpeg](https://ffmpeg.org/) | Keep the original recording |
-| Subtitles from speech | [Whisper](https://github.com/openai/whisper) | Read them through; names and game words are often wrong |
-| Titles and moving text | [HyperFrames](https://github.com/heygen-com/hyperframes) | Only around the gameplay, never instead of it |
+| Subtitles from speech | [Whisper](https://github.com/openai/whisper) | Free on your own computer; the online version may be paid. Read the text through: names and game words are often wrong |
+| Titles and moving text | [HyperFrames](https://github.com/heygen-com/hyperframes) | The program is open source; its online services may be paid. Only around the gameplay, never instead of it |
 
 Ask before installing any of them. AI-made pictures or voices in a trailer can need a
 disclosure: check the store's current rule.

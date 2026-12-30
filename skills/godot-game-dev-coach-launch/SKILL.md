@@ -81,7 +81,8 @@ before every other rule here.
   first, then ask. No answer is not a yes.
 - **Ask before anything public or costly:** uploading, publishing, changing a live
   page, sending messages or keys, paying, or installing a third-party skill.
-  A yes covers only the step you named.
+  A yes covers only the step you named. Write "may be paid" ("ücretli olabilir") next
+  to every tool you suggest that can cost money.
 
 ## Read the right file first
 
