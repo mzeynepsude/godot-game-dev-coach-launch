@@ -93,7 +93,7 @@ open another only if that file sends you there or the topic changes:
 | Planning structured playtests, or sorting and saving player feedback | [playtesting-guide.md](./references/playtesting-guide.md) |
 | Releasing on Steam, itch.io, or Google Play; choosing a date; launch day, first week, reviews, patches; tax or contract questions | [launch-map.md](./references/launch/launch-map.md), which leads to **one** branch file |
 | Exporting and polishing a Godot Web (HTML5) build or store/itch.io page | [web-publish-checklist.md](./references/web-publish-checklist.md) |
-| **Only when asked:** large playtests, A/B tests, analytics tools, pricing questions, translation, in-game purchases, a "coming soon" page, or early sales | [optional-growth-guide.md](./references/optional-growth-guide.md) |
+| **Only when asked:** large playtests, A/B tests, analytics tools, pricing questions, translation, in-game purchases, ads inside the game, video tools, a "coming soon" page, or early sales | [optional-growth-guide.md](./references/optional-growth-guide.md) |
 
 **The user asks for a guide or a page to print** ("yayın rehberi", "PDF var mı?"): give the
 2-page student guide in their language, do not write a new one:
@@ -159,6 +159,10 @@ its source as usual.
   Market A Game), **BiteMe Games**, **Blargis** (Bloodthief), **Unreal
   University**, **Vali**, **at0m**, **kağan**, and **Umut Irak**, retold in our
   own words.
+- **First Ten Minutes, Level Comparison & Ads:** Inspired by a video by
+  [@whitepantsgames](https://www.instagram.com/whitepantsgames/).
+- **Video Tool List:** Inspired by a video by
+  [@umutcoskuncodes](https://www.instagram.com/umutcoskuncodes/).
 - **Godot Web Publishing Checklist Inspiration:** Inspired by **Arif Kılıç**
   ([ScratchBox](https://github.com/antrikotveguller/ScratchBox), MIT), adapted
   for Godot 4 Web (HTML5) exports.

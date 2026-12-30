@@ -175,6 +175,13 @@ For launch day, urgent fixes, and reviews, open
   players, ask them or watch a session instead of trusting percentages. Fix the
   earliest common stopping point before adding content. Any automatic tracking
   needs a privacy decision by the developer first.
+- **Look at the first ten minutes first.** Everyone sees them, so a fix there reaches
+  the most players. Note who is still playing after 1, 5 and 10 minutes; for a short
+  game use its first tenth, its middle and its end. In a small playtest, a watch and a
+  list are enough.
+- **Compare the levels with each other.** A level where clearly more players stop than
+  in the others is the place to fix, even if the number looks small. With a handful of
+  players, watch one of them play it before changing anything.
 - Post-launch feedback loop: collecting player notes and turning recurring
   friction into `P0 / P1 / P2` tasks back in the core coach's sprint plan.
 - **Short weekly review:** Check recent updates of the similar games, note what

@@ -6,6 +6,13 @@ All notable changes to this add-on are documented here. The format follows
 
 ## [Unreleased]
 
+### Added
+- **Where players stop:** look at the first ten minutes first, and compare the levels with
+  each other. Inspired by a video by [@whitepantsgames](https://www.instagram.com/whitepantsgames/).
+- **Optional, only when asked:** ads that the player starts, and free tools for a trailer
+  or a short clip (Godot Movie Maker, FFmpeg, Whisper, HyperFrames). The tool list is
+  inspired by a video by [@umutcoskuncodes](https://www.instagram.com/umutcoskuncodes/).
+
 ## [0.2.0] - 2026-12-24 *(Public Draft)*
 
 ### Fixed

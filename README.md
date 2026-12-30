@@ -190,6 +190,9 @@ instructions and `plugin.json` metadata.
 - **Launch experience shared publicly by:** **Chris Zukowski** (How To Market A
   Game), **BiteMe Games**, **Blargis** (Bloodthief), **Unreal University**,
   **Vali**, **at0m**, **kağan**, and **Umut Irak**.
+- **Ideas from Instagram videos by:** [@whitepantsgames](https://www.instagram.com/whitepantsgames/)
+  (first ten minutes, level comparison, ads) and
+  [@umutcoskuncodes](https://www.instagram.com/umutcoskuncodes/) (video tool list).
 - **Godot Web Publishing Checklist Inspiration:** Inspired by **Arif Kılıç**
   ([ScratchBox](https://github.com/antrikotveguller/ScratchBox) ·
   [Live Site](https://antrikotveguller.github.io/ScratchBox/), MIT license),
