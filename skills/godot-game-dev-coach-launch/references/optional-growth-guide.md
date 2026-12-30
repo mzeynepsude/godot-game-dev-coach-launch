@@ -1,8 +1,8 @@
 # Optional: Growing Bigger *[DRAFT]*
 
 Read this only when the developer asks about large tests, A/B tests, analytics
-tools, pricing, translation, a "coming soon" page, early sales, or in-game
-purchases. **Never raise these for a small first game, and never treat them as
+tools, pricing, translation, a "coming soon" page, early sales, in-game
+purchases, ads inside the game, or tools for making a video. **Never raise these for a small first game, and never treat them as
 requirements.**
 
 ## Large Playtests
@@ -55,6 +55,31 @@ requirements.**
   real price, and keep the game enjoyable without paying.
 - Check store and consumer rules, with extra care when children may play. The
   honest selling line in the strategy file still applies.
+
+## Ads Inside a Phone Game
+- **Let the player choose.** An ad the player starts for a small reward disturbs less
+  than one that interrupts the game. This is what one solo developer reported, not a
+  rule for every game.
+- The game must be fair and finishable without watching any.
+- Never place an ad where a finger lands by accident, and never in the first minutes.
+- Ads need a privacy decision and a store declaration, and children's games have
+  stricter rules: read [launch/google-play.md](./launch/google-play.md) first.
+
+## Tools for a Trailer or a Short Clip
+Real gameplay comes first; the trailer rules are in
+[product-strategy-draft.md](./product-strategy-draft.md). A free recorder and a simple
+editor are enough for a first game. When the developer wants an AI assistant to help
+with the editing (checked 2026-12-30):
+
+| Need | Free tool | Careful |
+| :--- | :--- | :--- |
+| A smooth recording of a prepared scene | Godot's Movie Maker mode ([guide](https://docs.godotengine.org/en/stable/tutorials/animation/creating_movies.html)) | Not made for recording live play; use a screen recorder for that |
+| Cut, join, change the format | [FFmpeg](https://ffmpeg.org/) | Keep the original recording |
+| Subtitles from speech | [Whisper](https://github.com/openai/whisper) | Read them through; names and game words are often wrong |
+| Titles and moving text | [HyperFrames](https://github.com/heygen-com/hyperframes) | Only around the gameplay, never instead of it |
+
+Ask before installing any of them. AI-made pictures or voices in a trailer can need a
+disclosure: check the store's current rule.
 
 ## Selling Before the Game Is Finished
 - Safer first steps: a clearly labelled "coming soon" page or a wishlist, with

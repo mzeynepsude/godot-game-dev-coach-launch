@@ -10,7 +10,7 @@ someone's tax or tell them whether to open a company. Checked 2026-12-23.
 | Donations | Small browser games | Most players will not pay |
 | One price | A complete PC game | Players compare it with similar games |
 | Extra content (DLC) | A game people already finished and liked | Do not remove parts of the base game to sell them |
-| Ads | Very short phone games with many players | Earns little with few players; privacy rules apply |
+| Ads | Very short phone games with many players | Earns little with few players; privacy rules apply. Better started by the player than forced |
 | In-game purchases | Games played for months | Needs constant work; extra care with children |
 
 Start with the simplest model that fits. Price questions are in
