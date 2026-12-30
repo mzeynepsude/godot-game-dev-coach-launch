@@ -6,6 +6,9 @@ All notable changes to this add-on are documented here. The format follows
 
 ## [Unreleased]
 
+### Changed
+- Tools that can cost money are marked "may be paid", and the coach says so when it suggests one.
+
 ### Added
 - **Where players stop:** look at the first ten minutes first, and compare the levels with
   each other. Inspired by a video by [@whitepantsgames](https://www.instagram.com/whitepantsgames/).
